@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="facebook-domain-verification" content="958bcfu66aqsth7aqq2g51a6esnpn8" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0f1f">
+<title>عالمي — العب مع صحابك في عالم افتراضي مصري</title>
+<meta name="description" content="عالمي — عالم افتراضي مصري بالعربي: اتمشّى في الشارع، اصطاد من الرصيف، افتح كافيه، وفرّش بيتك. العب من المتصفح أو حمّل التطبيق.">
+<link rel="canonical" href="https://newalamy.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="عالمي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://newalamy.com/">
+<meta property="og:title" content="عالمي | 3almy — لعبة عالم افتراضي">
+<meta property="og:description" content="عالمي — عالم افتراضي مصري بالعربي: اتمشّى في الشارع، اصطاد من الرصيف، افتح كافيه، وفرّش بيتك. العب من المتصفح أو حمّل التطبيق.">
+<meta property="og:image" content="https://newalamy.com/marhab-home/img/main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="عالمي | 3almy — لعبة عالم افتراضي">
+<meta name="twitter:description" content="عالمي — عالم افتراضي مصري بالعربي: اتمشّى في الشارع، اصطاد من الرصيف، افتح كافيه، وفرّش بيتك. العب من المتصفح أو حمّل التطبيق.">
+<link rel="icon" href="/marhab-home/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/marhab-home/img/main.jpg">
+<style>
+/* 3almy home v2 — self-contained (no site.css dependency: site.css is CDN-cached 4h) */
+:root{
+  --bg:#0a0f1f;--bg2:#0f1630;--card:rgba(20,28,56,.72);--line:rgba(255,255,255,.10);
+  --text:#eef2ff;--muted:#a9b4d6;--gold:#ffc14d;--gold2:#ff9e2c;--ink:#241503;
+  --blue:#38bdf8;--blue2:#2563eb;--green:#34d399;--green2:#059669;--violet:#7c6cff;--discord:#5865f2;
+  --r:18px;--shadow:0 18px 50px rgba(0,0,0,.45);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.7;overflow-x:hidden;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+img{max-width:100%;display:block}
+a{color:inherit}
+.hidden{display:none!important}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 18px}
+.gold{background:linear-gradient(180deg,#ffe39a,var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:10px}
+
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:14px;padding:13px 22px;font:800 16px/1.2 "Cairo",sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,filter .2s;-webkit-tap-highlight-color:transparent;min-height:48px}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.6;cursor:default}
+.btn svg{width:22px;height:22px;flex:none;fill:currentColor}
+.btn-gold{background:linear-gradient(180deg,#ffd36e,var(--gold) 40%,var(--gold2));color:var(--ink);box-shadow:0 8px 24px rgba(255,158,44,.35),inset 0 -3px 0 rgba(0,0,0,.18)}
+.btn-gold:hover{filter:brightness(1.06)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border:1.5px solid rgba(255,255,255,.22)}
+.btn-ghost:hover{border-color:var(--gold)}
+.btn-green{background:linear-gradient(180deg,#5eead4,var(--green) 40%,var(--green2));color:#04261b;box-shadow:0 8px 22px rgba(52,211,153,.28),inset 0 -3px 0 rgba(0,0,0,.15)}
+.btn-blue{background:linear-gradient(180deg,#7dd3fc,var(--blue) 40%,var(--blue2));color:#fff;box-shadow:0 8px 22px rgba(37,99,235,.35),inset 0 -3px 0 rgba(0,0,0,.15)}
+.btn-discord{background:linear-gradient(180deg,#7b85ff,var(--discord));color:#fff;box-shadow:0 8px 22px rgba(88,101,242,.35),inset 0 -3px 0 rgba(0,0,0,.15)}
+.btn-sm{padding:8px 14px;font-size:14px;min-height:40px;border-radius:12px}
+.btn-block{width:100%}
+
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(10,15,31,.78);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:10px;height:62px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;min-width:0}
+.brand img{width:40px;height:40px;border-radius:12px;box-shadow:0 0 0 2px rgba(255,193,77,.5)}
+.brand .name{font-weight:900;font-size:20px;line-height:1.1;white-space:nowrap}
+.brand small{display:block;font-weight:600;font-size:11px;color:var(--muted)}
+.main-nav{display:none;gap:4px;margin-inline-start:18px}
+.main-nav a{text-decoration:none;color:var(--muted);font-weight:700;font-size:15px;padding:8px 12px;border-radius:10px}
+.main-nav a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.spacer{flex:1}
+.lang-switch{display:inline-flex;align-items:center;gap:5px;text-decoration:none;color:var(--muted);font-weight:800;font-size:13px;padding:8px 10px;border-radius:10px;border:1px solid var(--line);min-height:40px}
+.lang-switch svg{width:16px;height:16px;fill:currentColor}
+.old-flash{display:none}
+
+/* ---------- hero ---------- */
+.hero{position:relative;isolation:isolate;overflow:hidden;padding:34px 0 30px}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:center;filter:saturate(1.15)}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
+  radial-gradient(120% 70% at 50% 0%,rgba(10,15,31,.25),rgba(10,15,31,.85) 60%,var(--bg) 100%),
+  linear-gradient(180deg,rgba(10,15,31,.35),rgba(10,15,31,.65) 55%,var(--bg))}
+.stars{position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:
+  radial-gradient(2px 2px at 12% 18%,#fff8,transparent 60%),radial-gradient(1.5px 1.5px at 78% 12%,#fff9,transparent 60%),
+  radial-gradient(2px 2px at 64% 32%,#ffe39a99,transparent 60%),radial-gradient(1.5px 1.5px at 30% 8%,#fff7,transparent 60%),
+  radial-gradient(2px 2px at 90% 40%,#fff6,transparent 60%),radial-gradient(1.5px 1.5px at 45% 22%,#fff8,transparent 60%);
+  animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes twinkle{from{opacity:.5}to{opacity:1}}
+.hero-grid{display:grid;gap:26px;align-items:center}
+.hero-text{text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,193,77,.12);border:1px solid rgba(255,193,77,.4);color:#ffe0a0;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:ping 1.8s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(52,211,153,.7)}80%,100%{box-shadow:0 0 0 10px rgba(52,211,153,0)}}
+.hero h1{margin:14px 0 8px;font-size:clamp(32px,9vw,60px);line-height:1.2;font-weight:900;letter-spacing:-.5px;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero .lead{margin:0 auto 22px;max-width:560px;color:#d5dcf3;font-size:clamp(15px,4vw,18px)}
+.play-cta{position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:2px;border:0;cursor:pointer;width:min(100%,360px);padding:18px 26px 16px;border-radius:22px;
+  background:linear-gradient(180deg,#ffe08a,var(--gold) 35%,var(--gold2));color:var(--ink);font-family:"Cairo",sans-serif;
+  box-shadow:0 0 0 4px rgba(255,193,77,.22),0 16px 40px rgba(255,158,44,.45),inset 0 -5px 0 rgba(0,0,0,.18),inset 0 2px 0 rgba(255,255,255,.6);
+  animation:breathe 2.2s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.play-cta:active{transform:scale(.97)}
+.play-cta .big{display:flex;align-items:center;gap:12px;font-size:clamp(28px,8vw,36px);font-weight:900;line-height:1.1}
+.play-cta .big svg{width:34px;height:34px;fill:currentColor;transform:scaleX(-1)}
+.play-cta .small{font-size:13px;font-weight:700;opacity:.8}
+@keyframes breathe{0%,100%{box-shadow:0 0 0 4px rgba(255,193,77,.22),0 16px 40px rgba(255,158,44,.40),inset 0 -5px 0 rgba(0,0,0,.18),inset 0 2px 0 rgba(255,255,255,.6)}50%{box-shadow:0 0 0 10px rgba(255,193,77,.10),0 18px 56px rgba(255,158,44,.65),inset 0 -5px 0 rgba(0,0,0,.18),inset 0 2px 0 rgba(255,255,255,.6)}}
+.quick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:420px;margin:18px auto 0}
+.quick a{display:flex;flex-direction:column;align-items:center;gap:4px;padding:12px 6px;border-radius:16px;text-decoration:none;font-weight:800;font-size:13px;background:rgba(15,22,48,.7);border:1px solid var(--line);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:border-color .2s,transform .15s}
+.quick a:active{transform:scale(.96)}
+.quick a:hover{border-color:rgba(255,255,255,.3)}
+.quick svg{width:28px;height:28px}
+.quick .q-apk svg{fill:var(--green)}.quick .q-pc svg{fill:var(--blue)}.quick .q-dc svg{fill:#8b93ff}
+.hero .note{display:block;margin-top:14px;color:var(--muted);font-size:13px;font-weight:600}
+.hero-model{display:none}
+
+/* ---------- auth card ---------- */
+.auth-card{position:relative;background:linear-gradient(180deg,rgba(24,33,66,.92),rgba(14,20,42,.94));border:1px solid rgba(255,193,77,.28);border-radius:22px;padding:22px 18px;box-shadow:var(--shadow);scroll-margin-top:80px}
+.auth-card h2{margin:0 0 4px;font-size:22px;font-weight:900;text-align:center}
+.auth-card .tabs{display:none}
+.msg{display:none;margin:10px 0;padding:10px 12px;border-radius:12px;font-size:14px;font-weight:700}
+.msg.show{display:block}
+.msg.info{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.4);color:#bfe8ff}
+.msg.ok{background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.45);color:#c9f7e5}
+.msg.warn{background:rgba(255,193,77,.12);border:1px solid rgba(255,193,77,.45);color:#ffe7b3}
+.msg.err{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.5);color:#ffd0d0}
+.field{margin:12px 0}
+.field label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.field input{width:100%;height:50px;border-radius:14px;border:1.5px solid rgba(255,255,255,.14);background:rgba(5,9,22,.6);color:var(--text);padding:0 14px;font:600 16px "Cairo",sans-serif;transition:border-color .2s}
+.field input:focus{outline:0;border-color:var(--gold)}
+.field input:disabled{opacity:.55}
+.rowline{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--muted);margin:6px 0 14px}
+.rowline label{display:flex;align-items:center;gap:6px;cursor:pointer}
+.rowline input{width:18px;height:18px;accent-color:var(--gold)}
+.rowline a{color:#ffd27a;font-weight:700}
+.forgot-box{font-size:13px;color:#ffe7b3;background:rgba(255,193,77,.08);border:1px dashed rgba(255,193,77,.4);border-radius:12px;padding:10px 12px;margin-bottom:12px}
+.forgot-box a{color:#ffd27a}
+.auth-card .play-btn{width:100%;font-size:19px;min-height:54px}
+.auth-card .dl-btn{width:100%;margin-top:10px}
+.dl-alt{text-align:center;font-size:12.5px;color:var(--muted);margin-top:8px}
+.dl-alt button{background:none;border:0;color:#9fdcff;font:700 12.5px "Cairo",sans-serif;cursor:pointer;text-decoration:underline;padding:4px}
+.or{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:13px;margin:12px 0}
+.or::before,.or::after{content:"";flex:1;height:1px;background:var(--line)}
+.status-line{margin-top:12px;text-align:center;font-size:12.5px;color:var(--muted)}
+
+/* ---------- sections ---------- */
+.section{padding:46px 0;scroll-margin-top:62px}
+.section h2{margin:0 0 6px;font-size:clamp(24px,6.4vw,36px);font-weight:900;line-height:1.3}
+.section .sub{margin:0 0 22px;color:var(--muted)}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.section-head .more{color:#ffd27a;font-weight:800;text-decoration:none;white-space:nowrap;font-size:14px}
+.kicker{display:inline-block;font-size:12px;font-weight:900;letter-spacing:.5px;color:var(--gold);background:rgba(255,193,77,.1);border-radius:999px;padding:3px 12px;margin-bottom:8px}
+
+/* downloads */
+.dl-grid{display:grid;gap:14px}
+.dl-card{position:relative;overflow:hidden;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;display:flex;flex-direction:column;gap:6px}
+.dl-card::after{content:"";position:absolute;inset-inline-end:-40px;top:-40px;width:140px;height:140px;border-radius:50%;opacity:.18;filter:blur(8px)}
+.dl-card.apk::after{background:var(--green)}.dl-card.pc::after{background:var(--blue)}.dl-card.dc::after{background:var(--discord)}
+.dl-card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;margin-bottom:4px}
+.dl-card .ico svg{width:30px;height:30px;fill:#fff}
+.dl-card.apk .ico{background:linear-gradient(160deg,#34d399,#059669)}
+.dl-card.pc .ico{background:linear-gradient(160deg,#38bdf8,#2563eb)}
+.dl-card.dc .ico{background:linear-gradient(160deg,#8b93ff,#5865f2)}
+.dl-card h3{margin:0;font-size:20px;font-weight:900}
+.dl-card p{margin:0;color:var(--muted);font-size:14.5px}
+.dl-card .tip{font-size:12.5px;color:#9db8cf}
+.dl-card .btn{margin-top:10px}
+.dl-count{margin:4px 0 0;font-size:13px;color:var(--muted);text-align:center}
+.dl-count-num{color:var(--text);font-weight:900}
+
+/* shop strip */
+.shopstrip-head{text-align:center}
+.shopstrip-title{display:inline-flex;align-items:center;gap:12px;text-decoration:none;color:var(--text,#fff);font-size:clamp(30px,7vw,48px);font-weight:900;line-height:1.3;padding:4px 10px}
+.shopstrip-title .gold{background:linear-gradient(180deg,#ffe08a,var(--gold) 45%,var(--gold2));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 18px rgba(255,158,44,.35))}
+.shopstrip-title .arr{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#ffd36e,var(--gold) 40%,var(--gold2));color:var(--ink);font-size:24px;box-shadow:0 8px 24px rgba(255,158,44,.4);transition:transform .2s}
+.shopstrip-title:hover .arr{transform:scale(1.1)}
+.shopstrip-head .sub{margin:4px auto 0}
+.shopstrip{position:relative;margin-top:26px;display:grid;gap:18px;direction:ltr;text-decoration:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+.shopstrip::before{content:"";position:absolute;inset:10% 20%;background:radial-gradient(closest-side,rgba(255,170,60,.22),transparent);filter:blur(30px);pointer-events:none}
+.ss-row{overflow:hidden;padding:14px 0}
+.ss-track{display:flex;gap:18px;width:max-content;animation:ss-left 70s linear infinite}
+.ss-row.rev .ss-track{animation-name:ss-right;animation-duration:60s}
+.shopstrip:hover .ss-track{animation-play-state:paused}
+@keyframes ss-left{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes ss-right{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.ss-item{flex:none;width:112px;height:112px;display:grid;place-items:center;border-radius:22px;position:relative;overflow:hidden;
+  background:linear-gradient(160deg,rgba(40,52,100,.85),rgba(16,22,48,.9));border:1px solid rgba(255,193,77,.22);
+  box-shadow:0 10px 26px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08);animation:ss-bob 4s ease-in-out infinite;transition:transform .25s,border-color .25s,box-shadow .25s}
+.ss-item:nth-child(3n+1){animation-delay:-1.3s}.ss-item:nth-child(3n+2){animation-delay:-2.6s}
+.ss-item::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.22) 50%,transparent 65%);transform:translateX(-120%);animation:ss-shine 5s ease-in-out infinite}
+.ss-item:nth-child(4n+2)::after{animation-delay:1.2s}.ss-item:nth-child(4n+3)::after{animation-delay:2.5s}.ss-item:nth-child(4n)::after{animation-delay:3.7s}
+.ss-item img{width:84%;height:84%;object-fit:contain;filter:drop-shadow(0 6px 10px rgba(0,0,0,.45))}
+.ss-item.wide{width:172px}
+.ss-item:hover{transform:translateY(-6px) scale(1.08);border-color:rgba(255,193,77,.7);box-shadow:0 14px 34px rgba(255,158,44,.35)}
+@keyframes ss-bob{0%,100%{translate:0 0}50%{translate:0 -6px}}
+@keyframes ss-shine{0%,60%{transform:translateX(-120%)}80%,100%{transform:translateX(120%)}}
+.shopstrip-cta{text-align:center;margin-top:22px}
+@media (min-width:768px){.ss-item{width:140px;height:140px;border-radius:26px}.ss-item.wide{width:214px}.ss-track{gap:22px}}
+@media (prefers-reduced-motion:reduce){.ss-row{overflow-x:auto}}
+
+/* features */
+.feat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.feat-card{background:linear-gradient(180deg,rgba(124,108,255,.12),rgba(20,28,56,.7));border:1px solid var(--line);border-radius:var(--r);padding:16px 12px;text-align:center}
+.feat-card img{width:84px;height:84px;margin:0 auto 6px;filter:drop-shadow(0 8px 16px rgba(0,0,0,.4))}
+.feat-card h3{margin:0;font-size:16px;font-weight:900}
+.feat-card p{margin:2px 0 0;font-size:13px;color:var(--muted)}
+.jobs{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.jobs h3{margin:0 0 10px;font-size:16px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{background:rgba(255,193,77,.1);border:1px solid rgba(255,193,77,.35);color:#ffe0a0;border-radius:999px;padding:5px 14px;font-size:13.5px;font-weight:800}
+
+/* tiles (places + more) */
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 12px}
+.tile .ico{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:rgba(255,193,77,.12);margin-bottom:6px}
+.tile .ico svg{width:20px;height:20px;fill:var(--gold)}
+.tile h3{margin:0;font-size:15px;font-weight:900}
+.tile p{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.6}
+
+/* events */
+#eventsList{display:grid;gap:10px}
+.event{display:grid;grid-template-columns:1fr;gap:6px;background:var(--card);border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:16px;padding:14px 16px}
+.event .date b{display:block;font-size:14px;color:#ffe0a0}
+.event .date span{font-size:12.5px;color:var(--muted)}
+.event h3{margin:0;font-size:17px;font-weight:900;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.event p{margin:0;color:var(--muted);font-size:14px}
+.badge{font-size:11.5px;font-weight:800;color:#c9f7e5;background:rgba(52,211,153,.14);border:1px solid rgba(52,211,153,.4);border-radius:999px;padding:1px 10px}
+
+/* discord band */
+.community{position:relative;overflow:hidden;border-radius:24px;padding:26px 20px;text-align:center;background:radial-gradient(120% 120% at 100% 0%,rgba(88,101,242,.55),transparent 60%),radial-gradient(120% 120% at 0% 100%,rgba(255,158,44,.35),transparent 60%),#121a3a;border:1px solid rgba(139,147,255,.35)}
+.community h2{margin:0 0 6px}
+.community p{margin:0 auto 16px;max-width:520px;color:#d5dcf3}
+
+/* footer */
+footer{border-top:1px solid var(--line);padding:30px 0 20px;color:var(--muted);font-size:14px;text-align:center}
+.foot-brand{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;color:var(--text);margin-bottom:12px}
+.foot-brand img{width:34px;height:34px;border-radius:10px}
+.foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:0 0 14px;padding:0;list-style:none}
+.foot-links a{text-decoration:none;color:#cdd6f6;font-weight:700}
+.foot-links a:hover{color:var(--gold)}
+footer .help a{color:#ffd27a}
+
+/* mobile bottom bar */
+.mbar{position:fixed;inset-inline:0;bottom:0;z-index:60;display:flex;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(10,15,31,.9);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease}
+.mbar.show{transform:none}
+.mbar .btn{flex:1}
+.mbar .btn-ghost{flex:0 0 auto;padding-inline:16px}
+
+/* ---------- version modal (same IDs / targets as today) ---------- */
+.version-modal{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(3,6,16,.78);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+.version-modal .vm-dialog{position:relative;width:100%;max-width:560px;max-height:90vh;overflow-y:auto;background:linear-gradient(180deg,#18214a,#0d1330);border:1.5px solid rgba(255,193,77,.55);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.6);padding:30px 20px 22px;text-align:center}
+.version-modal p{margin:0 0 16px;color:var(--text);font-size:14.5px;line-height:1.9}
+.version-modal .vp-btns{display:flex;flex-direction:column;gap:10px}
+.version-modal .vp-btn{display:block;border:0;border-radius:14px;padding:14px 18px;font:800 15px/1.35 "Cairo",sans-serif;text-decoration:none;cursor:pointer}
+.version-modal .vp-btn-flash{background:linear-gradient(180deg,#ffd36e,var(--gold2));color:var(--ink)}
+.version-modal .vp-btn-html5{background:linear-gradient(180deg,#7dd3fc,var(--blue2));color:#fff}
+.version-modal .vm-close{position:absolute;top:10px;inset-inline-end:10px;width:38px;height:38px;border:0;border-radius:50%;background:rgba(255,255,255,.1);color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.version-modal .vm-close:hover{background:#e11d48}
+.version-modal .vp-btn-confirm{background:linear-gradient(180deg,#f87171,#dc2626);color:#fff}
+.version-modal .vp-btn-cancel{background:transparent;color:var(--text);border:1.5px solid rgba(255,255,255,.28)}
+.version-modal .vp-langs{display:flex;gap:8px;justify-content:center;margin-bottom:14px}
+.version-modal .vp-lang{width:44px;height:44px;border:1.5px solid rgba(255,255,255,.28);border-radius:12px;background:transparent;color:var(--text);font:800 14px "Cairo",sans-serif;text-transform:uppercase;cursor:pointer}
+.version-modal .vp-lang.active{background:linear-gradient(180deg,#ffd36e,var(--gold2));color:var(--ink);border-color:var(--gold)}
+
+/* ---------- larger screens ---------- */
+@media (min-width:640px){
+  .quick{grid-template-columns:repeat(3,1fr)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .event{grid-template-columns:220px 1fr;align-items:center}
+  .dl-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:980px){
+  body{padding-bottom:0}
+  .mbar{display:none}
+  .main-nav{display:flex}
+  .old-flash{display:inline-flex}
+  .hero{padding:70px 0 80px;min-height:calc(100vh - 62px)}
+  .hero-grid{grid-template-columns:1.25fr .9fr;gap:40px}
+  .hero-text{text-align:start}
+  .hero .lead{margin-inline:0}
+  .quick{margin-inline:0}
+  .hero-model{display:block;position:absolute;inset-inline-start:36%;bottom:0;width:300px;z-index:-1;opacity:.95;pointer-events:none}
+  .hero-model img{filter:drop-shadow(0 20px 40px rgba(0,0,0,.6));animation:float 5s ease-in-out infinite}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .feat-grid{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .community{padding:40px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<!-- SVG icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11-6.86a1 1 0 0 0 0-1.7l-11-6.86A1 1 0 0 0 8 5.14z"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path d="M17.6 9.48l1.84-3.18a.4.4 0 0 0-.7-.4l-1.86 3.22a11.4 11.4 0 0 0-9.76 0L5.26 5.9a.4.4 0 1 0-.7.4L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></symbol>
+  <symbol id="i-windows" viewBox="0 0 24 24"><path d="M3 5.1l7.4-1v7.1H3zm8.3-1.2L21 2.5v8.7h-9.7zM3 12.1h7.4v7.1L3 18.2zm8.3 0H21v8.6l-9.7-1.4z"/></symbol>
+  <symbol id="i-discord" viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5A20.3 20.3 0 0 0 .1 18a19.9 19.9 0 0 0 6 3l1.3-2.1a12.9 12.9 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3 20.2 20.2 0 0 0-3.6-13.6zM8 15.3c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.5 8 10.5s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 2C7 2 3 6 3 11c0 2.4 1 4.6 2.6 6.2L12 22l6.4-4.8C20 15.6 21 13.4 21 11c0-5-4-9-9-9zm0 12.5A3.5 3.5 0 1 1 12 7.5a3.5 3.5 0 0 1 0 7z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 9h-3.6a15.7 15.7 0 0 0-1.4-6.1A8 8 0 0 1 19.9 11zM12 4.1c1 1.3 1.9 3.6 2.2 6.9H9.8c.3-3.3 1.2-5.6 2.2-6.9zM9.1 4.9A15.7 15.7 0 0 0 7.7 11H4.1a8 8 0 0 1 5-6.1zM4.1 13h3.6c.1 2.3.6 4.4 1.4 6.1a8 8 0 0 1-5-6.1zm7.9 6.9c-1-1.3-1.9-3.6-2.2-6.9h4.4c-.3 3.3-1.2 5.6-2.2 6.9zm2.9-.8c.8-1.7 1.3-3.8 1.4-6.1h3.6a8 8 0 0 1-5 6.1z"/></symbol>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <img src="/marhab-home/img/logo.png" alt="عالمي" width="40" height="40">
+      <span class="name">عالمي<small>عالم افتراضي مصري</small></span>
+    </a>
+    <nav class="main-nav" aria-label="القائمة">
+      <a href="#download">تحميل</a>
+      <a href="#features">المميزات</a>
+      <a href="#places">الأماكن</a>
+      <a href="#events">الحفلات</a>
+      <a href="/shop">المتجر</a>
+    </nav>
+    <div class="spacer"></div>
+    <a class="btn btn-ghost btn-sm old-flash" href="/play-new/" title="النسخة القديمة من اللعبة (فلاش عبر Ruffle)">الإصدار القديم (فلاش)</a>
+    <a class="lang-switch" id="langEn" href="/en/" title="Switch to English"><svg aria-hidden="true"><use href="#i-globe"/></svg>EN</a>
+    <a class="btn btn-gold btn-sm" href="#authCard">دخول</a>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" aria-labelledby="heroTitle">
+  <div class="bg"><img src="/marhab-home/img/main.jpg" alt="" fetchpriority="high"></div>
+  <div class="stars"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow"><span class="dot"></span>مجاني — العب من المتصفح أو الموبايل</span>
+        <h1 id="heroTitle">اصنع <span class="gold">عالمك الخاص</span><br>وعِش مع صحابك</h1>
+        <p class="lead">زيّن شخصيتك، انزل شوارع المدينة، اصطاد من الرصيف، افتح كافيه، فرّش بيتك واحضر الحفلات — كل ده في عالم مصري بالعربي.</p>
+
+        <button type="button" class="play-cta" id="heroPlay" data-action="play">
+          <span class="big"><svg aria-hidden="true"><use href="#i-play"/></svg>العب الآن</span>
+          <span class="small">PLAY — ادخل العالم</span>
+        </button>
+
+        <div class="quick" aria-label="تحميل وروابط">
+          <a class="q-apk" href="https://newalamy.com/downloads/3alamy-v2.apk"><svg aria-hidden="true"><use href="#i-android"/></svg>أندرويد</a>
+          <a class="q-pc" href="https://newalamy.com/downloads/3alamy-pc.exe" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-windows"/></svg>كمبيوتر</a>
+          <a class="q-dc" href="https://newalamy.com/discord" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-discord"/></svg>ديسكورد</a>
+        </div>
+        <span class="note">مجانًا · حساب واحد لكل الأجهزة</span>
+      </div>
+
+      <div class="hero-model" aria-hidden="true">
+        <img class="model" src="/marhab-home/img/model-3.png" alt="">
+      </div>
+
+      <!-- ============ AUTH (IDs identical to the live home: login logic unchanged) ============ -->
+      <div class="auth-card" id="authCard">
+        <div id="authBox">
+          <h2 id="authTitle">أهلًا بيك في عالمي</h2>
+          <div class="tabs">
+            <button type="button" class="tab active" id="tabLogin">دخول</button>
+          </div>
+          <div id="msg" class="msg"></div>
+
+          <form id="loginForm" autocomplete="off" novalidate>
+            <div class="field">
+              <label for="loginId">البريد الإلكتروني أو اسم المستخدم</label>
+              <input id="loginId" type="text" dir="ltr" style="text-align:left" placeholder="name@example.com" maxlength="80" autocapitalize="off" spellcheck="false" disabled>
+            </div>
+            <div class="field">
+              <label for="loginPass">كلمة المرور</label>
+              <input id="loginPass" type="password" dir="ltr" style="text-align:left" placeholder="كلمة المرور" maxlength="128" disabled>
+            </div>
+            <div class="rowline">
+              <label><input type="checkbox" id="rememberMe" checked> افتكرني</label>
+              <a href="#" id="forgotLink">نسيت كلمة المرور؟</a>
+            </div>
+            <div class="forgot-box hidden" id="forgotBox">
+              استرجاع كلمة المرور لسه بيتجهز على السيرفر — لو نسيت باسوردك، اعمل حساب جديد من <a href="/login/">صفحة الدخول</a>، أو كلّم إدارة اللعبة.
+            </div>
+            <button type="submit" class="btn btn-gold play-btn" id="playBtn" disabled>العب — PLAY</button>
+            <a class="btn btn-blue dl-btn" id="downloadBtn" href="#download">حمّل التطبيق</a>
+            <div class="dl-alt"><span id="dlAltText"></span> <button type="button" id="dlAltBtn">النسخة التانية</button></div>
+            <div class="or">أو</div>
+            <a class="btn btn-ghost btn-block" href="/login/">سجّل حساب جديد — SIGN UP</a>
+          </form>
+          <div class="status-line" id="statusLine">جارٍ تجهيز الصفحة…</div>
+        </div>
+
+        <div id="loggedInBox" class="hidden" style="text-align:center">
+          <div class="msg ok show" id="loggedInMsg"></div>
+          <p style="line-height:2;color:#cfe0ee;margin:8px 0">حسابك جاهز — دوس الزرار وادخل العالم على طول.</p>
+          <a class="btn btn-gold play-btn" href="/play/">العب الآن — PLAY</a>
+          <button type="button" class="btn btn-ghost btn-block" style="margin-top:12px" id="logoutBtn">تسجيل خروج من المتصفح</button>
+          <div class="status-line">تسجيل الخروج بيمسح دخولك من الجهاز ده — حسابك بيفضل موجود وتقدر تدخل بيه تاني.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section class="section" id="download">
+  <div class="wrap">
+    <span class="kicker">تحميل</span>
+    <h2>حمّل تطبيق <span class="gold">عالمي</span></h2>
+    <p class="sub">العب من موبايلك أو من الكمبيوتر — نفس حسابك ونفس عالمك.</p>
+    <div class="dl-grid">
+      <div class="dl-card apk">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-android"/></svg></div>
+        <h3>أندرويد — APK</h3>
+        <p>تطبيق الموبايل — تحميل مباشر من موقعنا، حوالي 40 ميجا. ثبّته وادخل بحسابك على طول.</p>
+        <p class="tip">ملاحظة: إذا كانت نسخة قديمة مثبتة، احذفها أولًا ثم ثبّت النسخة الجديدة.</p>
+        <a class="btn btn-green btn-block" href="https://newalamy.com/downloads/3alamy-v2.apk"><svg aria-hidden="true"><use href="#i-android"/></svg>تحميل للأندرويد</a>
+        <p class="dl-count" id="dlCountApk"><span class="dl-count-num">+500</span> تحميل</p>
+      </div>
+      <div class="dl-card pc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-windows"/></svg></div>
+        <h3>كمبيوتر — ويندوز EXE</h3>
+        <p>نسخة الكمبيوتر — ثبّتها على ويندوز والعب بشاشة كبيرة.</p>
+        <a class="btn btn-blue btn-block" href="https://newalamy.com/downloads/3alamy-pc.exe" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-windows"/></svg>تحميل للكمبيوتر</a>
+        <p class="dl-count" id="dlCountPc"><span class="dl-count-num">+500</span> تحميل</p>
+      </div>
+      <div class="dl-card dc">
+        <div class="ico"><svg aria-hidden="true"><use href="#i-discord"/></svg></div>
+        <h3>مجتمع ديسكورد</h3>
+        <p>اعرف الأخبار والحفلات أول بأول، اسأل، واتعرّف على لاعيبة تانيين.</p>
+        <a class="btn btn-discord btn-block" href="https://newalamy.com/discord" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-discord"/></svg>ادخل الديسكورد</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SHOP STRIP ============ -->
+<section class="section" id="shop">
+  <div class="wrap">
+    <div class="shopstrip-head">
+      <span class="kicker">المتجر</span><br>
+      <a class="shopstrip-title" href="/shop"><span>افتح <span class="gold">الشوب</span></span><span class="arr" aria-hidden="true">←</span></a>
+      <p class="sub">كروت VIP وشارات وملصقات وسكنات — كلها مستنياك في الشوب.</p>
+    </div>
+  </div>
+  <a class="shopstrip" href="/shop" aria-label="منتجات متجر عالمي">
+    <div class="ss-row"><div class="ss-track"><span class="ss-item wide"><img src="/marhab-home/img/shop/vip-diamond.webp" alt="" decoding="async"></span><span class="ss-item wide"><img src="/marhab-home/img/shop/vip-elite.webp" alt="" decoding="async"></span><span class="ss-item wide"><img src="/marhab-home/img/shop/vip-gold.webp" alt="" decoding="async"></span><span class="ss-item wide"><img src="/marhab-home/img/shop/vip-silver.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/CARD_ACTOR.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/CARD_CAFE.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/CARD_CAPITAN.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/CARD_DIAMOND_CLUB.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/CARD_MUSIC.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/CARD_SANALIKAX.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-vip1.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-shop-mania.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-shopping.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-quest-first.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-quest-mania.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-ramadan.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-christmas2025.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-christmas2026.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-diamondBadge3.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-estateBadge3.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-halloweenBadge.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-partyislandBadge3.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-styleBadge3.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-summerBadge.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-valentineBadge.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-winterBadge.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-worldcupbadge.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-sanilBadge3.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/badge-shipBadge1.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item wide"><img src="/marhab-home/img/shop/vip-diamond.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item wide"><img src="/marhab-home/img/shop/vip-elite.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item wide"><img src="/marhab-home/img/shop/vip-gold.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item wide"><img src="/marhab-home/img/shop/vip-silver.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/CARD_ACTOR.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/CARD_CAFE.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/CARD_CAPITAN.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/CARD_DIAMOND_CLUB.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/CARD_MUSIC.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/CARD_SANALIKAX.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-vip1.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-shop-mania.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-shopping.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-quest-first.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-quest-mania.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-ramadan.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-christmas2025.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-christmas2026.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-diamondBadge3.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-estateBadge3.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-halloweenBadge.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-partyislandBadge3.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-styleBadge3.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-summerBadge.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-valentineBadge.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-winterBadge.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-worldcupbadge.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-sanilBadge3.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/badge-shipBadge1.webp" alt="" decoding="async"></span></div></div>
+    <div class="ss-row rev"><div class="ss-track"><span class="ss-item"><img src="/marhab-home/img/shop/sticker-AutumnSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-CampSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-CaptainSticker2.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-NewYearSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-PartyIsland.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-PetSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-RamadanSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-SpringSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-SummerSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-WinterSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-cafe.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-christmasSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-halloweenSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-heartSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-newyear.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-party.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-treeSticker.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/sticker-summer.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/D49ng5Er.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/X7mnxPp9.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/XkkFxRmZ.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/hmLJdePt.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/kardanadam_paket.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/porfgG3E.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/skin-wRv3fd2e.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/skin-hDed2dw1.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/skin-p6yPb4aN.webp" alt="" decoding="async"></span><span class="ss-item"><img src="/marhab-home/img/shop/skin-sWf3vfE2.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-AutumnSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-CampSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-CaptainSticker2.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-NewYearSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-PartyIsland.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-PetSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-RamadanSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-SpringSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-SummerSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-WinterSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-cafe.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-christmasSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-halloweenSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-heartSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-newyear.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-party.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-treeSticker.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/sticker-summer.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/D49ng5Er.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/X7mnxPp9.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/XkkFxRmZ.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/hmLJdePt.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/kardanadam_paket.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/porfgG3E.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/skin-wRv3fd2e.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/skin-hDed2dw1.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/skin-p6yPb4aN.webp" alt="" decoding="async"></span><span aria-hidden="true" class="ss-item"><img src="/marhab-home/img/shop/skin-sWf3vfE2.webp" alt="" decoding="async"></span></div></div>
+  </a>
+  <div class="shopstrip-cta"><a class="btn btn-gold" href="/shop">افتح الشوب</a></div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section" id="features">
+  <div class="wrap">
+    <span class="kicker">المميزات</span>
+    <h2>صيد الصبح، كافيه الضهر، <span class="gold">وحفلة بالليل.</span></h2>
+    <p class="sub">كل اللي يخلي العالم حي.</p>
+    <div class="feat-grid">
+      <div class="feat-card"><img src="/marhab-home/img/feat-street.png" alt="" loading="lazy"><h3>انزل الشارع</h3><p>اتمشّى في شوارع المدينة وقابل صحابك.</p></div>
+      <div class="feat-card"><img src="/marhab-home/img/feat-fish.png" alt="" loading="lazy"><h3>اصطاد سمك</h3><p>اصطاد من الرصيف وبيع صيدك.</p></div>
+      <div class="feat-card"><img src="/marhab-home/img/feat-space.png" alt="" loading="lazy"><h3>استكشف الكون</h3><p>سافر لعالم إكس والمريخ.</p></div>
+      <div class="feat-card"><img src="/marhab-home/img/feat-career.png" alt="" loading="lazy"><h3>اختار مهنتك</h3><p>اشتغل واكسب وطوّر شخصيتك.</p></div>
+    </div>
+    <div class="jobs">
+      <h3>اختار واحدة من 6 مهن:</h3>
+      <div class="pills">
+        <span class="pill">حارس أمن</span><span class="pill">رسّام</span><span class="pill">صحفي</span>
+        <span class="pill">مخرج</span><span class="pill">مرشد</span><span class="pill">موسيقي</span>
+      </div>
+    </div>
+    <div class="grid" style="margin-top:18px">
+      <div class="tile"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.5-.4-1-1-1h-2a1 1 0 0 0-1 1 6 6 0 1 1-6-6c0-.6.4-1 1-1h2c.6 0 1-.4 1-1V4c0-.6-.4-1-1-1h-2zM7 9h10v2H7z"/></svg></div><h3>حفلات ودي جي</h3><p>ليلة عالمي كل جمعة — مزيكا ورقص ولمة.</p></div>
+      <div class="tile"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 6h-3V4a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2zM9 4h6v2H9zm11 14H4V8h16z"/></svg></div><h3>متجر وملابس</h3><p>لبس مصري أصيل: جلباب وعباية وطربوش.</p></div>
+      <div class="tile"><div class="ico"><svg viewBox="0 0 24 24"><path d="M20 2H4a2 2 0 0 0-2 2v18l4-4h14a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2zm-9 9H7V9h4zm6 0h-4V9h4zm-6 4H7v-2h4zm6 0h-4v-2h4z"/></svg></div><h3>شات مع صحابك</h3><p>دردشة حيّة مع كل اللي في العالم.</p></div>
+      <div class="tile"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4-4.8-2.5-4.8 2.5.9-5.4L4.2 7.7l5.4-.8z"/></svg></div><h3>مهام وجوائز</h3><p>مهام يومية ومستويات وهدايا جوه اللعبة.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PLACES ============ -->
+<section class="section" id="places">
+  <div class="wrap">
+    <span class="kicker">الأماكن</span>
+    <h2>أماكن تستناك في <span class="gold">عالمي</span></h2>
+    <p class="sub">من الشارع الرئيسي للسوق المصري والكورنيش.</p>
+    <div class="grid" id="placesGrid"></div>
+  </div>
+</section>
+
+<!-- ============ EVENTS ============ -->
+<section class="section" id="events">
+  <div class="wrap">
+    <span class="kicker">الفعاليات</span>
+    <h2>الحفلات والفعاليات <span class="gold">الأسبوعية</span></h2>
+    <p class="sub">المواعيد بتوقيت القاهرة — وبتتحدث تلقائيًا كل أسبوع.</p>
+    <div id="eventsList"></div>
+  </div>
+</section>
+
+<!-- ============ COMMUNITY ============ -->
+<section class="section" id="community">
+  <div class="wrap">
+    <div class="community">
+      <h2>انضم لمجتمع <span class="gold">عالمي</span></h2>
+      <p>أخبار التحديثات، مواعيد الحفلات، مسابقات وجوائز — كله على الديسكورد.</p>
+      <a class="btn btn-discord" href="https://newalamy.com/discord" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-discord"/></svg>ادخل الديسكورد</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand"><img src="/marhab-home/img/logo.png" alt="" width="34" height="34"> عالمي — عالم افتراضي مصري</div>
+    <ul class="foot-links">
+      <li><a href="/play/">العب من المتصفح</a></li>
+      <li><a href="#download">تحميل التطبيق</a></li>
+      <li><a href="https://newalamy.com/discord" target="_blank" rel="noopener">ديسكورد</a></li>
+      <li><a href="/shop">المتجر</a></li>
+      <li><a href="/login/">صفحة الدخول</a></li>
+      <li><a href="/play-new/">الإصدار القديم (فلاش)</a></li>
+      <li><a href="/en/" id="langEn2">English</a></li>
+    </ul>
+    <div class="help">لو واجهتك مشكلة في الدخول، جرّب <a href="/login/">صفحة الدخول</a>.</div>
+    <div>© 2026 3almy — جميع الحقوق محفوظة.</div>
+  </div>
+</footer>
+
+<!-- mobile sticky action bar -->
+<div class="mbar" id="mbar">
+  <button type="button" class="btn btn-gold" data-action="play"><svg aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-play"/></svg>العب الآن</button>
+  <a class="btn btn-ghost" href="#download" aria-label="تحميل التطبيق"><svg aria-hidden="true"><use href="#i-android"/></svg>تحميل</a>
+</div>
+
+<!-- ============ VERSION CHOICE MODAL (same IDs / targets as the live home) ============ -->
+<div class="version-modal" id="versionModal" role="dialog" aria-modal="true" aria-label="اختر نسخة اللعبة">
+  <div class="vm-dialog">
+    <button type="button" class="vm-close" id="vmClose" aria-label="Close">&times;</button>
+    <div class="vp-langs" role="group" aria-label="Language">
+      <button type="button" class="vp-lang" data-lang="tr">tr</button>
+      <button type="button" class="vp-lang active" data-lang="ar">ar</button>
+      <button type="button" class="vp-lang" data-lang="en">en</button>
+    </div>
+    <div id="vpMain">
+      <p id="vpText"></p>
+      <div class="vp-btns">
+        <a class="vp-btn vp-btn-html5" id="vpBtnHtml5" href="/login/?next=/play/"></a>
+        <a class="vp-btn vp-btn-flash" id="vpBtnFlash" href="/play-new/"></a>
+      </div>
+    </div>
+    <div id="vpConfirm" style="display:none">
+      <p id="vpConfirmText"></p>
+      <div class="vp-btns">
+        <button type="button" class="vp-btn vp-btn-confirm" id="vpBtnYes"></button>
+        <button type="button" class="vp-btn vp-btn-cancel" id="vpBtnCancel"></button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ================= config (unchanged from the live home) ================= */
+  var TOKEN_KEY = 'marhab_login_token';
+  var USER_KEY = 'marhab_login_user';
+  var GENDER_KEY = 'marhab_gender';
+  var APK_URL = 'https://newalamy.com/downloads/3alamy-v2.apk';
+  var EXE_URL = 'https://newalamy.com/downloads/3alamy-pc.exe';
+
+  var state = { status: 'init', code: null, csrf: null, token: null, username: null, busy: false, sfs: null, dlMode: null };
+  window.__marhabHome = state;
+
+  function $(id) { return document.getElementById(id); }
+  function on(el, ev, fn) { if (el) el.addEventListener(ev, fn); }
+  function showMsg(text, kind) { var m = $('msg'); m.textContent = text; m.className = 'msg show ' + (kind || 'info'); }
+  function hideMsg() { var m = $('msg'); m.className = 'msg'; m.textContent = ''; }
+  function setStatus(text) { $('statusLine').textContent = text; }
+  function enableForms() {
+    ['loginId', 'loginPass'].forEach(function (id) { $(id).disabled = false; });
+    $('playBtn').disabled = false;
+  }
+  function disableForms(dis) {
+    ['loginId', 'loginPass'].forEach(function (id) { $(id).disabled = dis; });
+    $('playBtn').disabled = dis;
+  }
+
+  /* ================= download button (UA detection) ================= */
+  function setDownload(mode) {
+    state.dlMode = mode;
+    var b = $('downloadBtn');
+    if (mode === 'apk') {
+      b.href = APK_URL;
+      b.textContent = 'حمّل تطبيق الأندرويد (APK)';
+      b.removeAttribute('target');
+      $('dlAltText').textContent = 'بتدور على نسخة الكمبيوتر؟';
+      $('dlAltBtn').textContent = 'تحميل نسخة الكمبيوتر (EXE)';
+    } else {
+      b.href = EXE_URL;
+      b.textContent = 'حمّل نسخة الكمبيوتر (ويندوز — EXE)';
+      b.setAttribute('target', '_blank');
+      b.setAttribute('rel', 'noopener');
+      $('dlAltText').textContent = 'بتدور على نسخة الأندرويد؟';
+      $('dlAltBtn').textContent = 'تحميل تطبيق الأندرويد (APK)';
+    }
+  }
+  (function detectDownload() {
+    var ua = navigator.userAgent || '';
+    setDownload(/Android/i.test(ua) ? 'apk' : 'exe');
+  })();
+
+  /* ================= crypto ================= */
+  function sha256hex(str) {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) { return ('0' + b.toString(16)).slice(-2); }).join('');
+    });
+  }
+
+  /* ================= api (unchanged) ================= */
+  function apiHandshake(code) {
+    return fetch('/app/api/handshake?code=' + encodeURIComponent(code)).then(function (r) {
+      return r.json().catch(function () { return { ok: false, error: 'badrequest', msg: 'السيرفر رد بشكل غير متوقع.' }; });
+    });
+  }
+  function apiPost(path, csrf, body) {
+    return fetch('/app/api/' + path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF': csrf },
+      body: JSON.stringify(body)
+    }).then(function (r) {
+      return r.json().catch(function () { return { ok: false, http: r.status, error: r.status === 404 ? 'notready' : 'badrequest' }; })
+        .then(function (j) { return { http: r.status, json: j }; });
+    });
+  }
+  function apiTokenLogin(csrf, token) {
+    return fetch('/app/api/token-login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF': csrf },
+      body: JSON.stringify({ token: token })
+    }).then(function (r) { return r.json(); });
+  }
+  function apiLogout(token) {
+    return fetch('/app/api/logout', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: token })
+    }).then(function (r) { return r.json(); }).catch(function () { return null; });
+  }
+  function friendlyError(j) {
+    if (j && j.msg) return j.msg;
+    if (!j) return 'حصلت مشكلة، جرّب تاني.';
+    switch (j.error) {
+      case 'email_taken': return 'الإيميل ده متسجل قبل كده — جرّب تدخل بيه من تبويب «دخول».';
+      case 'username_taken': return 'الاسم ده متاخد — جرّب اسم تاني.';
+      case 'rate': return 'محاولات كتير — استنى دقيقة وحاول تاني.';
+      case 'session': return 'الجلسة خلصت — حدّث الصفحة وحاول تاني.';
+      case 'invalid': return 'بيانات الدخول غير صحيحة — اتأكد من الإيميل والباسورد.';
+      case 'notready': return 'التسجيل لسه بيتفعّل على السيرفر — جرّب من صفحة الدخول بعد شوية.';
+      default: return 'حصلت مشكلة، جرّب تاني.';
+    }
+  }
+
+  /* ================= SFS (guest connect for handshake, unchanged) ================= */
+  function loadSfsApi() {
+    return new Promise(function (resolve, reject) {
+      if (window.SFS2X) return resolve();
+      var s = document.createElement('script');
+      s.src = '/marhab-home/sfs2x-api.js';
+      s.onload = function () { resolve(); };
+      s.onerror = function () { reject(new Error('تعذّر تحميل مكتبة الاتصال')); };
+      document.head.appendChild(s);
+    });
+  }
+  function connectGuest(deviceId) {
+    return new Promise(function (resolve, reject) {
+      var sfs = new SFS2X.SmartFox();
+      var done = false;
+      var to = setTimeout(function () {
+        if (done) return; done = true;
+        try { sfs.disconnect(); } catch (e) {}
+        reject(new Error('انتهت المهلة — السيرفر مردّش'));
+      }, 15000);
+      sfs.addEventListener(SFS2X.SFSEvent.CONNECTION, function (e) {
+        if (!e.success) {
+          if (done) return; done = true; clearTimeout(to);
+          reject(new Error('تعذّر الاتصال بسيرفر اللعبة'));
+          return;
+        }
+        var p = new SFS2X.SFSObject();
+        p.putUtfString('token', '');
+        p.putUtfString('deviceId', deviceId);
+        p.putUtfString('clientKey', 'MARHAB_V2_SSAAASCVVVAAA');
+        p.putUtfString('platform', 'web');
+        p.putUtfString('agent', (navigator.userAgent || '').slice(0, 120));
+        p.putUtfString('client', 'js');
+        p.putUtfString('location', 'web');
+        sfs.send(new SFS2X.LoginRequest('', '', p, 'local'));
+      });
+      sfs.addEventListener(SFS2X.SFSEvent.LOGIN, function (e) {
+        if (done) return; done = true; clearTimeout(to);
+        resolve({ sfs: sfs, user: e.user });
+      });
+      sfs.addEventListener(SFS2X.SFSEvent.LOGIN_ERROR, function (e) {
+        if (done) return; done = true; clearTimeout(to);
+        reject(new Error('الدخول كضيف فشل: ' + (e.errorMessage || '')));
+      });
+      sfs.addEventListener(SFS2X.SFSEvent.CONNECTION_LOST, function () {
+        if (done) return; done = true; clearTimeout(to);
+        reject(new Error('الاتصال انقطع'));
+      });
+      sfs.connect('newalamy.com', 443, true);
+    });
+  }
+  function waitForToken(sfs, ms) {
+    return new Promise(function (resolve) {
+      var done = false;
+      var to = setTimeout(function () { if (!done) { done = true; resolve(null); } }, ms);
+      var h = function (e) {
+        if (e.cmd === 'externalTokenComplete') {
+          if (done) return; done = true; clearTimeout(to);
+          try { sfs.removeEventListener(SFS2X.SFSEvent.EXTENSION_RESPONSE, h); } catch (err) {}
+          var t = null;
+          try { t = e.params.getUtfString('token'); } catch (err) {}
+          resolve(t);
+        }
+      };
+      sfs.addEventListener(SFS2X.SFSEvent.EXTENSION_RESPONSE, h);
+    });
+  }
+
+  /* ================= flows (unchanged) ================= */
+  /* PLAY GATE: mirror the login token into a cookie so the nginx /play/
+     gate (validator :18992) sees the website login. Same as /login/ page. */
+  function setTokenCookie(token) {
+    try {
+      if (token && /^[0-9a-f]{64}$/.test(token)) {
+        document.cookie = TOKEN_KEY + '=' + token + '; Path=/; Max-Age=2592000; Secure; SameSite=Lax';
+      }
+    } catch (e) {}
+  }
+  function clearTokenCookie() {
+    try { document.cookie = TOKEN_KEY + '=; Path=/; Max-Age=0; Secure; SameSite=Lax'; } catch (e) {}
+  }
+  function storeToken(token, username, gender) {
+    try {
+      var remember = $('rememberMe') ? $('rememberMe').checked : true;
+      var store = remember ? localStorage : sessionStorage;
+      store.setItem(TOKEN_KEY, token);
+      store.setItem(USER_KEY, username);
+      setTokenCookie(token);
+      if (gender) localStorage.setItem(GENDER_KEY, gender);
+    } catch (e) {}
+  }
+  function showLoggedIn(username) {
+    $('authBox').classList.add('hidden');
+    $('loggedInBox').classList.remove('hidden');
+    $('loggedInMsg').textContent = 'أهلًا بيك يا «' + username + '» — أنت مسجّل دخول دلوقتي.';
+  }
+
+  var playOverride = null; // set after a session error / missing token (was playBtn.onclick)
+  function doPlay() {
+    if (playOverride) { playOverride(); return; }
+    if (state.status === 'done' && state.token) { location.href = '/play/'; return; }
+    if (state.status !== 'ready' || state.busy) { location.href = '/login/'; return; }
+    var id = $('loginId').value.trim();
+    var password = $('loginPass').value;
+    if (!id || !password) { location.href = '/login/'; return; } // no credentials = log in or register on /login
+    doLogin(id, password, function () { location.href = '/play/'; });
+  }
+  window.doPlay = doPlay;
+
+  function doLogin(id, password, onOk) {
+    state.busy = true;
+    disableForms(true);
+    $('playBtn').textContent = 'بيدخّل…';
+    hideMsg();
+    setStatus('بيدخّل…');
+    var body = { password: password };
+    if (id.indexOf('@') !== -1) body.email = id; else body.username = id.toLowerCase();
+    var tokenPromise = state.sfs ? waitForToken(state.sfs, 15000) : Promise.resolve(null);
+    apiPost('login', state.csrf, body).then(function (res) {
+      var j = res.json;
+      if (j.ok) {
+        (tokenPromise || Promise.resolve(null)).then(function (token) {
+          state.busy = false;
+          try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+          if (j.token && /^[0-9a-f]{64}$/.test(j.token)) token = j.token; // website token first: the SFS externalToken is not accepted by the website gates (validator / token-login)
+          var username = j.username || (body.username || id);
+          if (token && /^[0-9a-f]{64}$/.test(token)) {
+            state.token = token; state.username = username; state.status = 'done';
+            storeToken(token, username);
+            showLoggedIn(username);
+            if (onOk) onOk();
+          } else {
+            state.status = 'token-missing';
+            showMsg('الدخول تم بس التوكن موصلش للصفحة في الوقت المناسب. حدّث الصفحة ودوس «العب» تاني — هيجيلك توكن جديد.', 'warn');
+            setStatus('الحساب موجود — سجّل دخول بيه من جلسة جديدة.');
+            $('playBtn').textContent = 'العب — PLAY';
+            $('playBtn').disabled = false;
+            playOverride = function () { location.reload(); };
+          }
+        });
+      } else {
+        state.busy = false;
+        showMsg(friendlyError(j), 'err');
+        if (j.error === 'session') {
+          state.status = 'session-error';
+          setStatus('الجلسة دي خلصت — حدّث الصفحة لجلسة جديدة.');
+          $('playBtn').textContent = 'حدّث الصفحة';
+          $('playBtn').disabled = false;
+          playOverride = function () { location.reload(); };
+        } else {
+          disableForms(false);
+          $('playBtn').textContent = 'العب — PLAY';
+          setStatus('جرّب تاني — الفشل مش بيحرق الجلسة.');
+        }
+      }
+    }).catch(function (e) {
+      state.busy = false;
+      disableForms(false);
+      $('playBtn').textContent = 'العب — PLAY';
+      showMsg('تعذّر الوصول للسيرفر: ' + e.message, 'err');
+      setStatus('اتأكد من النت وحاول تاني.');
+    });
+  }
+
+  function doLogout() {
+    var tok = null;
+    try { tok = localStorage.getItem(TOKEN_KEY) || sessionStorage.getItem(TOKEN_KEY); } catch (e) {}
+    var done = function () {
+      try { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(USER_KEY); sessionStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(USER_KEY); } catch (e) {}
+      clearTokenCookie();
+      location.reload();
+    };
+    if (tok && /^[0-9a-f]{64}$/.test(tok)) { apiLogout(tok).then(done, done); setTimeout(done, 3000); }
+    else done();
+  }
+  window.doLogout = doLogout;
+
+  function initStandalone() {
+    setStatus('بنتواصل مع سيرفر اللعبة…');
+    loadSfsApi().then(function () {
+      var deviceId = 'web-' + (crypto.randomUUID ? crypto.randomUUID() : ('' + Date.now() + Math.floor(Math.random() * 1e9)));
+      state.deviceId = deviceId;
+      return connectGuest(deviceId).then(function (r) {
+        state.sfs = r.sfs;
+        return sha256hex('marhab:' + deviceId).then(function (h) {
+          var code = 'dev:' + h.slice(0, 40);
+          state.code = code;
+          return apiHandshake(code);
+        }).then(function (j) {
+          if (j.ok && j.csrf) {
+            state.csrf = j.csrf; state.status = 'ready';
+            enableForms();
+            setStatus('متصل — سجّل أو ادخل.');
+          } else {
+            state.status = 'session-error';
+            showMsg('الجلسة اترفضت: ' + (j.msg || 'حدّث الصفحة وحاول تاني'), 'err');
+            setStatus('حدّث الصفحة وحاول تاني.');
+          }
+        });
+      });
+    }).catch(function (e) {
+      state.status = 'error';
+      showMsg('تعذّر الاتصال بسيرفر اللعبة: ' + e.message + ' — بس تقدر تحمّل التطبيق.', 'err');
+      setStatus('جرّب تحديث الصفحة.');
+      $('playBtn').disabled = false; // play still works: it goes to /login/
+    });
+  }
+
+  function tryAutoLogin(savedToken, savedUser) {
+    setStatus('بنرجّع تسجيل دخولك…');
+    loadSfsApi().then(function () {
+      var deviceId = 'web-' + (crypto.randomUUID ? crypto.randomUUID() : ('' + Date.now() + Math.floor(Math.random() * 1e9)));
+      state.deviceId = deviceId;
+      return connectGuest(deviceId).then(function (r) {
+        state.sfs = r.sfs;
+        return sha256hex('marhab:' + deviceId).then(function (h) { return apiHandshake('dev:' + h.slice(0, 40)); });
+      }).then(function (j) {
+        if (!(j.ok && j.csrf)) throw new Error('session');
+        state.csrf = j.csrf;
+        return apiTokenLogin(j.csrf, savedToken);
+      }).then(function (r) {
+        if (r && r.ok && r.token) {
+          try { localStorage.setItem(TOKEN_KEY, r.token); localStorage.setItem(USER_KEY, r.username || savedUser); } catch (e) {}
+          setTokenCookie(r.token);
+          state.token = r.token; state.username = r.username || savedUser; state.status = 'done';
+          try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+          showLoggedIn(state.username);
+        } else throw new Error('invalid');
+      });
+    }).catch(function () {
+      try { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(USER_KEY); sessionStorage.removeItem(TOKEN_KEY); sessionStorage.removeItem(USER_KEY); } catch (e) {}
+      state.token = null; state.username = null;
+      if (state.sfs && state.csrf) {
+        state.status = 'ready';
+        enableForms();
+        setStatus('متصل — سجّل أو ادخل.');
+      } else {
+        try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+        state.sfs = null; state.csrf = null;
+        initStandalone();
+      }
+    });
+  }
+
+  /* ================= static content ================= */
+  var PLACES = [
+    ['الشارع الرئيسي', 'قلب العالم — قابل صحابك واتمشى.'],
+    ['شارع ٢', 'شارع هادي بمحلات وكافيهات.'],
+    ['شارع ٣', 'ركن الألعاب واللمة.'],
+    ['شارع ١٠', 'أحدث شوارع المدينة.'],
+    ['شارع ٥', 'شارع التسوق والكافيهات.'],
+    ['السوق المصري', 'اتمشى في السوق واتفرج على المحلات.'],
+    ['كورنيش النيل', 'جولة على الكورنيش مع صحابك.'],
+    ['العقارات', 'بيوت وشقق تختار منها بيتك.'],
+    ['أويونيكا', 'ركن الألعاب والمسابقات.'],
+    ['لوبي نرييتا', 'مكان اللقاءات والفعاليات.'],
+    ['الرصيف', 'اصطاد من هنا وخد جولة على المينا.']
+  ];
+  function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function icon(id) {
+    var ns = 'http://www.w3.org/2000/svg', s = document.createElementNS(ns, 'svg'), u = document.createElementNS(ns, 'use');
+    s.setAttribute('viewBox', '0 0 24 24'); u.setAttribute('href', '#' + id); s.appendChild(u); return s;
+  }
+  function renderStatic() {
+    var g = $('placesGrid');
+    PLACES.forEach(function (p) {
+      var t = el('div', 'tile'), ic = el('div', 'ico');
+      ic.appendChild(icon('i-pin')); t.appendChild(ic);
+      t.appendChild(el('h3', null, p[0])); t.appendChild(el('p', null, p[1]));
+      g.appendChild(t);
+    });
+    renderEvents();
+  }
+  function nextEvent(weekday, hour, minute) {
+    var c = new Date(Date.now() + 2 * 3600 * 1000);
+    var add = (weekday - c.getUTCDay() + 7) % 7;
+    var wall = new Date(Date.UTC(c.getUTCFullYear(), c.getUTCMonth(), c.getUTCDate() + add, hour, minute));
+    if (wall.getTime() <= c.getTime()) wall = new Date(wall.getTime() + 7 * 86400 * 1000);
+    return new Date(wall.getTime() - 2 * 3600 * 1000);
+  }
+  function fmtCairo(d) {
+    try {
+      return new Intl.DateTimeFormat('ar-EG', { timeZone: 'Africa/Cairo', weekday: 'long', day: 'numeric', month: 'long', hour: 'numeric', minute: '2-digit' }).format(d);
+    } catch (e) { return d.toLocaleString('ar-EG'); }
+  }
+  function renderEvents() {
+    var list = [];
+    list.push({ d: nextEvent(5, 21, 0), title: 'ليلة عالمي', desc: 'الحفلة الأسبوعية: مزيكا ورقص مع الدي جي وفقرة متغيرة كل أسبوع.', place: 'Party Island', badge: 'كل جمعة' });
+    list.push({ d: nextEvent(2, 20, 0), title: 'سوق الثلاثاء', desc: 'جولة في السوق المصري — عروض ولمة.', place: 'السوق المصري', badge: 'كل ثلاثاء' });
+    list.push({ d: nextEvent(6, 18, 0), title: 'مسابقة الصيد', desc: 'مين هيصطاد أكتر من الرصيف؟ جوائز للفايزين.', place: 'الرصيف', badge: 'كل سبت' });
+    list.push({ d: nextEvent(0, 19, 0), title: 'جولة المبتدئين', desc: 'جولة تعريفية للاعبين الجدد في كل الأماكن.', place: 'الشارع الرئيسي', badge: 'كل أحد' });
+    list.push({ d: nextEvent(4, 20, 0), title: 'مسابقة أحلى طقم', desc: 'جهّز أحلى طقم عندك — مصري أو شيك — والفايزين ليهم جوائز.', place: 'Party Island', badge: 'كل خميس' });
+    list.sort(function (a, b) { return a.d - b.d; });
+    var box = $('eventsList');
+    list.forEach(function (ev) {
+      var row = el('div', 'event'), date = el('div', 'date'), info = el('div');
+      date.appendChild(el('b', null, fmtCairo(ev.d))); date.appendChild(el('span', null, ev.place));
+      var h = el('h3', null, ev.title); h.appendChild(el('span', 'badge', ev.badge));
+      info.appendChild(h); info.appendChild(el('p', null, ev.desc));
+      row.appendChild(date); row.appendChild(info); box.appendChild(row);
+    });
+  }
+
+  /* ================= download counters ================= */
+  function loadCounts() {
+    function set(id, n) {
+      var e = $(id);
+      if (!e || !isFinite(n)) return;
+      e.textContent = '';
+      e.appendChild(el('span', 'dl-count-num', '+' + Number(n).toLocaleString('en-US')));
+      e.appendChild(document.createTextNode(' تحميل'));
+    }
+    fetch('/marhab-home/downloads-count.json', { cache: 'no-store' })
+      .then(function (r) { return r.json(); })
+      .then(function (d) { set('dlCountApk', d.apk); set('dlCountPc', d.pc); })
+      .catch(function () { /* keep the static numbers */ });
+  }
+
+  /* ================= version modal (same texts / targets as the live home) ================= */
+  var VP = {
+    ar: { label: 'اختر نسخة اللعبة', text: 'مرحبًا أيها اللاعب! نحن نقوم الآن بتطوير نسخة المتصفح الجديدة HTML5، الأسرع من الفلاش القديم. لديك خياران: الأول، دخول النسخة القديمة واللعب والاستمتاع إلى أن ننتهي من صيانة وتطوير النسخة الأحدث. والثاني، الدخول لنسخة HTML5، ولكن سوف تواجه بعض الأخطاء والمشاكل الواردة التي يعمل عليها فريقنا التقني.', flash: 'الدخول للنسخة القديمة (فلاش)', html5: 'الدخول للنسخة الجديدة HTML5 (تحت التطوير)', confirm: 'هل أنت متأكد أنك تريد إغلاق هذه النافذة؟', yes: 'نعم، أغلقها', cancel: 'إلغاء' },
+    en: { label: 'Choose your game version', text: 'Hello, player! We are now developing the new HTML5 browser version, faster than the old Flash. You have two options: first, enter the old version and play and enjoy until we finish maintaining and developing the newest version. Second, enter the HTML5 version, but you may face some errors and issues that our technical team is working on.', flash: 'Enter the old version (Flash)', html5: 'Enter the new HTML5 version (under development)', confirm: 'Are you sure you want to close this window?', yes: 'Yes, close it', cancel: 'Cancel' },
+    tr: { label: 'Oyun sürümünü seç', text: "Merhaba oyuncu! Şu anda eski Flash'tan daha hızlı olan yeni HTML5 tarayıcı sürümünü geliştiriyoruz. İki seçeneğin var: birincisi, eski sürüme girip oynamak ve en yeni sürümün bakımını ve geliştirmesini bitirene kadar eğlenmek. İkincisi, HTML5 sürümüne girmek, ancak teknik ekibimizin üzerinde çalıştığı bazı hatalar ve sorunlarla karşılaşabilirsin.", flash: 'Eski sürüme gir (Flash)', html5: 'Yeni HTML5 sürümüne gir (geliştirme aşamasında)', confirm: 'Bu pencereyi kapatmak istediğinden emin misin?', yes: 'Evet, kapat', cancel: 'İptal' }
+  };
+  function vpSetLang(l) {
+    var s = VP[l], m = $('versionModal');
+    if (!s || !m) return;
+    m.setAttribute('aria-label', s.label);
+    $('vpText').textContent = s.text; $('vpBtnFlash').textContent = s.flash; $('vpBtnHtml5').textContent = s.html5;
+    $('vpConfirmText').textContent = s.confirm; $('vpBtnYes').textContent = s.yes; $('vpBtnCancel').textContent = s.cancel;
+    var btns = m.querySelectorAll('.vp-lang');
+    for (var i = 0; i < btns.length; i++) btns[i].classList.toggle('active', btns[i].getAttribute('data-lang') === l);
+    m.querySelector('.vm-dialog').setAttribute('dir', l === 'ar' ? 'rtl' : 'ltr');
+  }
+  window.vpSetLang = vpSetLang;
+  function wireModal() {
+    vpSetLang('ar');
+    var langs = document.querySelectorAll('.vp-lang');
+    for (var i = 0; i < langs.length; i++) on(langs[i], 'click', function () { vpSetLang(this.getAttribute('data-lang')); });
+    on($('vmClose'), 'click', function () { $('vpMain').style.display = 'none'; $('vpConfirm').style.display = 'block'; });
+    on($('vpBtnYes'), 'click', function () { $('versionModal').style.display = 'none'; });
+    on($('vpBtnCancel'), 'click', function () { $('vpConfirm').style.display = 'none'; $('vpMain').style.display = 'block'; });
+  }
+
+  /* ================= wiring (no inline handlers: CSP-ready) ================= */
+  function wire() {
+    var plays = document.querySelectorAll('[data-action="play"]');
+    for (var i = 0; i < plays.length; i++) on(plays[i], 'click', doPlay);
+    on($('loginForm'), 'submit', function (e) { e.preventDefault(); doPlay(); });
+    on($('forgotLink'), 'click', function (e) { e.preventDefault(); $('forgotBox').classList.toggle('hidden'); });
+    on($('dlAltBtn'), 'click', function () { setDownload(state.dlMode === 'apk' ? 'exe' : 'apk'); });
+    on($('logoutBtn'), 'click', doLogout);
+    ['langEn', 'langEn2'].forEach(function (id) { on($(id), 'click', function () { try { localStorage.setItem('alamy-lang', 'en'); } catch (e) {} }); });
+    /* mobile bar: show once the big hero Play button scrolls out of view */
+    var mbar = $('mbar'), hero = $('heroPlay');
+    if ('IntersectionObserver' in window && mbar && hero) {
+      new IntersectionObserver(function (es) { mbar.classList.toggle('show', !es[0].isIntersecting); }).observe(hero);
+    } else if (mbar) mbar.classList.add('show');
+    wireModal();
+  }
+
+  /* ================= init ================= */
+  function init() {
+    wire();
+    renderStatic();
+    loadCounts();
+    var savedToken = null, savedUser = null;
+    try { savedToken = localStorage.getItem(TOKEN_KEY); savedUser = localStorage.getItem(USER_KEY); } catch (e) {}
+    if (savedToken && savedUser && /^[0-9a-f]{64}$/.test(savedToken)) {
+      state.token = savedToken; state.username = savedUser;
+      tryAutoLogin(savedToken, savedUser);
+      return;
+    }
+    initStandalone();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+</script>
+</body>
+</html>

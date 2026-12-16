@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عالمي — سجّل والعب | عالم افتراضي مصري</title>
+<meta name="description" content="سجّل حساب جديد في عالمي أو ادخل بحسابك — عالم افتراضي مصري بالعربي.">
+<link rel="canonical" href="https://newalamy.com/login/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="عالمي">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://newalamy.com/login/">
+<meta property="og:title" content="عالمي | 3almy — سجّل والعب">
+<meta property="og:image" content="https://newalamy.com/marhab-home/img/main.jpg">
+<link rel="icon" href="/marhab-home/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#0a0f1f">
+<style>
+:root{--bg:#0a0f1f;--bg2:#0f1630;--card:rgba(20,28,56,.78);--card-solid:#141c38;--card2:#1a2449;--line:rgba(255,255,255,.10);--line2:rgba(255,255,255,.18);
+  --text:#eef2ff;--muted:#a9b4d6;--gold:#ffc14d;--gold2:#ff9e2c;--ink:#241503;--blue:#38bdf8;--blue2:#2563eb;--green:#34d399;--green2:#059669;--discord:#5865f2;--r:18px;--shadow:0 18px 50px rgba(0,0,0,.45)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Cairo",system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:radial-gradient(120% 60% at 50% 0%,#141d40 0%,var(--bg) 60%) fixed,var(--bg);color:var(--text);line-height:1.7;min-height:100vh;overflow-x:hidden}
+img{max-width:100%}
+a{color:#ffd27a}
+.hidden{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:10px}
+/* header (same as the homepage) */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(10,15,31,.80);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.site-header .hwrap{display:flex;align-items:center;gap:10px;height:62px;max-width:1160px;margin:0 auto;padding:0 16px}
+.site-header .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);min-width:0}
+.site-header .brand img{width:40px;height:40px;border-radius:12px;box-shadow:0 0 0 2px rgba(255,193,77,.5)}
+.site-header .brand .name{font-weight:900;font-size:20px;line-height:1.1;white-space:nowrap}
+.site-header .brand small{display:block;font-weight:600;font-size:11px;color:var(--muted)}
+.site-header .main-nav{display:none;gap:4px;margin-inline-start:18px}
+.site-header .main-nav a{text-decoration:none;color:var(--muted);font-weight:700;font-size:15px;padding:8px 12px;border-radius:10px}
+.site-header .main-nav a:hover{color:var(--text);background:rgba(255,255,255,.06)}
+.site-header .header-spacer{flex:1}
+.lang-switch{display:inline-flex;align-items:center;gap:5px;text-decoration:none;color:var(--muted);font:800 13px "Cairo",sans-serif;padding:8px 10px;border-radius:10px;border:1px solid var(--line);min-height:40px;background:transparent;white-space:nowrap}
+.lang-switch:hover{color:var(--text);border-color:var(--line2)}
+.lang-switch svg{width:16px;height:16px;fill:currentColor}
+.hdr-play{white-space:nowrap}
+.hdr-sub{display:none}
+@media (min-width:860px){.site-header .main-nav{display:flex}.hdr-sub{display:inline-flex}}
+/* buttons (same as the homepage) */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:14px;padding:13px 22px;font:800 16px/1.2 "Cairo",sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s ease,box-shadow .2s ease,filter .2s;-webkit-tap-highlight-color:transparent;min-height:48px;color:var(--text)}
+.btn:active{transform:scale(.97)}
+.btn:disabled{opacity:.6;cursor:not-allowed}
+.btn-gold{background:linear-gradient(180deg,#ffd36e,var(--gold) 40%,var(--gold2));color:var(--ink);box-shadow:0 8px 24px rgba(255,158,44,.30),inset 0 -3px 0 rgba(0,0,0,.18)}
+.btn-gold:hover{filter:brightness(1.06)}
+.btn-ghost{background:rgba(255,255,255,.06);color:var(--text);border:1.5px solid rgba(255,255,255,.22)}
+.btn-ghost:hover{border-color:var(--gold)}
+.btn-blue{background:linear-gradient(180deg,#7dd3fc,var(--blue) 40%,var(--blue2));color:#fff;box-shadow:0 8px 22px rgba(37,99,235,.35),inset 0 -3px 0 rgba(0,0,0,.15)}
+.btn-sm{padding:8px 14px;font-size:14px;min-height:40px;border-radius:12px;white-space:nowrap}
+/* footer (same as the homepage) */
+.site-footer{border-top:1px solid var(--line);margin-top:40px;padding:28px 16px 24px;color:var(--muted);font-size:14px;text-align:center}
+.site-footer .foot-brand{display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;color:var(--text);margin-bottom:12px}
+.site-footer .foot-brand img{width:34px;height:34px;border-radius:10px}
+.site-footer .foot-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:0 0 12px;padding:0;list-style:none}
+.site-footer .foot-links a{text-decoration:none;color:#cdd6f6;font-weight:700}
+.site-footer .foot-links a:hover{color:var(--gold)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* messages + fields (same look as the homepage login card) */
+.msg{display:none;margin:10px 0;padding:10px 12px;border-radius:12px;font-size:14px;font-weight:700;line-height:1.8}
+.msg.show{display:block}
+.msg.info{background:rgba(56,189,248,.12);border:1px solid rgba(56,189,248,.4);color:#bfe8ff}
+.msg.ok{background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.45);color:#c9f7e5}
+.msg.warn{background:rgba(255,193,77,.12);border:1px solid rgba(255,193,77,.45);color:#ffe7b3}
+.msg.err{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.5);color:#ffd0d0}
+.field{margin:12px 0}
+.field>label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.field input[type=text],.field input[type=email],.field input[type=password],.field input:not([type]),.field select,.field textarea{width:100%;min-height:50px;border-radius:14px;border:1.5px solid rgba(255,255,255,.14);background:rgba(5,9,22,.6);color:var(--text);padding:0 14px;font:600 16px "Cairo",sans-serif;transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--gold)}
+.field input:disabled,.field select:disabled{opacity:.55}
+.field select{appearance:none;-webkit-appearance:none;padding:0 12px}
+.field select option{background:#0f1630;color:var(--text)}
+.field .hint{font-size:12px;color:var(--muted);margin-top:6px;line-height:1.7}
+.status-line{margin-top:12px;text-align:center;font-size:12.5px;color:var(--muted);line-height:1.8}
+
+.login-hero{position:relative;isolation:isolate;overflow:hidden;min-height:calc(100vh - 62px);padding:26px 16px 40px}
+.login-hero .bg{position:absolute;inset:0;z-index:-2}
+.login-hero .bg img{width:100%;height:100%;object-fit:cover;filter:saturate(1.15)}
+.login-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 70% at 50% 0%,rgba(10,15,31,.35),rgba(10,15,31,.88) 60%,var(--bg) 100%),linear-gradient(180deg,rgba(10,15,31,.45),rgba(10,15,31,.75) 55%,var(--bg))}
+.login-wrap{position:relative;max-width:470px;margin:0 auto}
+.auth-card{background:linear-gradient(180deg,rgba(24,33,66,.94),rgba(14,20,42,.96));border:1px solid rgba(255,193,77,.28);border-radius:22px;padding:22px 18px;box-shadow:var(--shadow)}
+.auth-card h2{margin:0 0 12px;font-size:24px;font-weight:900;text-align:center}
+.lang-toggle{display:flex;gap:6px;justify-content:center;margin:0 auto 14px;padding:4px;width:max-content;max-width:100%;border-radius:999px;background:rgba(5,9,22,.55);border:1px solid var(--line)}
+.lang-btn{border:0;background:transparent;color:var(--muted);font:800 13px "Cairo",sans-serif;padding:6px 16px;border-radius:999px;cursor:pointer;min-height:34px}
+.lang-btn.active{background:linear-gradient(180deg,#ffd36e,var(--gold2));color:var(--ink)}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:5px;border-radius:16px;background:rgba(5,9,22,.55);border:1px solid var(--line);margin-bottom:8px}
+.tab{border:0;background:transparent;color:var(--muted);font:800 15px "Cairo",sans-serif;padding:10px 8px;border-radius:12px;cursor:pointer;min-height:44px}
+.tab.active{background:linear-gradient(180deg,#ffd36e,var(--gold) 40%,var(--gold2));color:var(--ink);box-shadow:0 6px 18px rgba(255,158,44,.28)}
+.dob-row{display:grid;grid-template-columns:1fr 1.3fr 1.2fr;gap:8px}
+.gender{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.gender label{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;border-radius:14px;border:1.5px solid rgba(255,255,255,.14);background:rgba(5,9,22,.5);font-weight:800;cursor:pointer}
+.gender label:has(input:checked){border-color:var(--gold);background:rgba(255,193,77,.12);color:#ffe0a0}
+.gender input{accent-color:var(--gold);width:18px;height:18px}
+.terms{display:flex;align-items:flex-start;gap:10px;font-size:13px;color:var(--muted);margin:12px 0;line-height:1.8}
+.terms input{width:20px;height:20px;flex:none;margin-top:3px;accent-color:var(--gold)}
+.cf-turnstile{display:flex;justify-content:center;min-height:65px}
+.auth-card .btn{min-height:52px;font-size:17px}
+#loggedInBox .btn,#doneSessionBox .btn{min-width:220px}
+#loggedInBox p,#doneSessionBox p{color:#cfe0ee!important}
+.login-tag{margin:16px 4px 0;text-align:center;color:var(--muted);font-size:14px;line-height:1.9}
+.login-tag a{color:#ffd27a;font-weight:700}
+</style>
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body class="login-page">
+<header class="site-header">
+  <div class="hwrap">
+    <a class="brand" href="/"><img src="/marhab-home/img/logo.png" alt="" width="40" height="40"><span class="name">عالمي<small>عالم افتراضي مصري</small></span></a>
+    <nav class="main-nav"><a href="/">الرئيسية</a><a href="/#download">تحميل</a><a href="/shop">المتجر</a></nav>
+    <div class="header-spacer"></div>
+    <a class="lang-switch" href="/en/login/" onclick="try{localStorage.setItem('alamy-lang','en')}catch(e){}" title="Switch to English"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm7.9 6h-3a15.6 15.6 0 0 0-1.2-3.3A8 8 0 0 1 19.9 8zM12 4.1c.7 1 1.3 2.3 1.7 3.9h-3.4C10.7 6.4 11.3 5.1 12 4.1zM8.3 4.7A15.6 15.6 0 0 0 7.1 8h-3a8 8 0 0 1 4.2-3.3zM4.1 10h3.6c.1 1.4.4 2.7.8 3.9H4.9A8 8 0 0 1 4.1 10zm0 6h3.6c.4 1.2.9 2.3 1.6 3.3A8 8 0 0 1 4.1 16zM12 19.9c-.7-1-1.3-2.3-1.7-3.9h3.4c-.4 1.6-1 2.9-1.7 3.9zm3.7-.6c.7-1 1.2-2.1 1.6-3.3h3.6a8 8 0 0 1-5.2 3.3zM15.5 14c.4-1.2.7-2.5.8-3.9h3.6a8 8 0 0 1-.8 3.9h-3.6zM14 10H10c-.1-1.3-.1-2.6 0-3.9h4c.1 1.3.1 2.6 0 3.9zm-4 2h4c-.1 1.3-.4 2.6-.8 3.9h-2.4c-.4-1.3-.7-2.6-.8-3.9z"/></svg>EN</a>
+    <a class="btn btn-gold btn-sm hdr-play" href="/play/">العب الآن</a>
+  </div>
+</header>
+
+<div class="login-hero">
+  <div class="bg"><img src="/marhab-home/img/main.jpg" alt=""></div>
+  <div class="login-wrap">
+    <!-- ============ AUTH (markup + IDs identical to the live old login page;
+         DEFAULT TAB IS LOGIN — the fix for the 2026-11-15 rollback bug) ============ -->
+    <div class="auth-card" id="authCard">
+      <h2 id="authTitle">ادخل بحسابك</h2>
+
+      <!-- LANGUAGE (Arabic / Turkish): per-player choice, saved server-side. -->
+      <div class="lang-toggle" id="langToggle">
+        <button type="button" class="lang-btn active" id="langArBtn" onclick="setLanguageChoice('ar')">العربية</button>
+        <button type="button" class="lang-btn" id="langTrBtn" onclick="setLanguageChoice('tr')">Türkçe</button>
+      </div>
+
+      <div id="authBox">
+        <div class="tabs">
+          <button type="button" class="tab" id="tabRegister" onclick="switchTab(true)">تسجيل جديد</button>
+          <button type="button" class="tab active" id="tabLogin" onclick="switchTab(false)">دخول</button>
+        </div>
+
+        <div id="msg" class="msg"></div>
+
+        <form id="authForm" onsubmit="return false;" autocomplete="off">
+          <div class="field hidden" id="emailField">
+            <label for="email">البريد الإلكتروني</label>
+            <input id="email" type="email" dir="ltr" style="text-align:left" placeholder="example@mail.com" maxlength="254" disabled>
+            <div class="hint">هنشتق منه اسم مستخدم إنجليزي تلقائي لحسابك في اللعبة — وهيظهر لك بعد التسجيل.</div>
+          </div>
+          <div class="field hidden" id="displayNameField">
+            <label for="displayName">الاسم اللي هيظهر في اللعبة</label>
+            <input id="displayName" type="text" placeholder="مثال: بابلو" maxlength="30" disabled>
+            <div class="hint">ده الاسم اللي هيظهر على بروفايلك جوّه اللعبة — مينفعش يتكرر، ومن حرفين لـ 30 حرف. الولد بينزل بالأفتار الولادي والبنت بالأفتار البناتي.</div>
+          </div>
+          <div class="field" id="userField">
+            <label for="username">البريد الإلكتروني أو اسم المستخدم</label>
+            <input id="username" type="text" dir="ltr" style="text-align:left" placeholder="بريدك أو اسم المستخدم" maxlength="254" disabled>
+            <div class="hint">لو سجّلت بالبريد الإلكتروني، اكتبه هنا — أو اكتب اسم المستخدم الإنجليزي بتاعك.</div>
+          </div>
+          <div class="field">
+            <label for="password">كلمة المرور</label>
+            <input id="password" type="password" dir="ltr" style="text-align:left" placeholder="8 حروف على الأقل" maxlength="128" disabled>
+            <div class="hint">من 8 لـ 128 حرف. احفظها كويس — مفيش استرجاع باسورد من الصفحة دي.</div>
+          </div>
+          <div class="field hidden" id="pw2Field">
+            <label for="password2">تأكيد كلمة المرور</label>
+            <input id="password2" type="password" dir="ltr" style="text-align:left" placeholder="اكتبها تاني" maxlength="128" disabled>
+          </div>
+          <div class="field hidden" id="dobField">
+            <label>تاريخ الميلاد</label>
+            <div class="dob-row">
+              <select id="dobDay" disabled><option value="">اليوم</option></select>
+              <select id="dobMonth" disabled><option value="">الشهر</option></select>
+              <select id="dobYear" disabled><option value="">السنة</option></select>
+            </div>
+            <div class="hint">اختياري — بس لو كتبته لازم يكون تاريخ صحيح فات.</div>
+          </div>
+          <div class="field hidden" id="genderField">
+            <label>شخصيتك</label>
+            <div class="gender">
+              <label><input type="radio" name="gender" value="boy" checked><span>ولد</span></label>
+              <label><input type="radio" name="gender" value="girl"><span>بنت</span></label>
+            </div>
+            <div class="hint">هيتطبق على شخصيتك على طول — الولد بينزل بالأفتار الولادي والبنت بالأفتار البناتي.</div>
+          </div>
+          <div class="terms hidden" id="termsField">
+            <input type="checkbox" id="terms">
+            <label for="terms">بالضغط على «إنشاء الحساب» أنت توافق على شروط الاستخدام وسياسة الخصوصية.</label>
+          </div>
+          <div class="field hidden" id="turnstileField">
+            <div class="cf-turnstile" data-sitekey="0x4AAAAAAGXAQHEkzKm1Fux0" data-theme="dark"></div>
+            <div class="hint">تأكيد إنك مش روبوت — لازم تعدي التحقق ده عشان تسجل.</div>
+          </div>
+          <button type="button" class="btn btn-gold" id="submitBtn" style="width:100%" onclick="doSubmit()" disabled>جارٍ الاتصال بالسيرفر…</button>
+          <div class="status-line" id="statusLine">جارٍ تجهيز الصفحة…</div>
+        </form>
+      </div>
+
+      <!-- logged in -->
+      <div id="loggedInBox" class="hidden" style="text-align:center">
+        <div class="msg ok show" id="loggedInMsg"></div>
+        <p style="line-height:2;color:#cfe0ee">حسابك جاهز — دوس الزرار وادخل العالم على طول.</p>
+        <a class="btn btn-gold" id="playNowBtn" href="/play/" style="margin-top:8px">العب الآن</a>
+        <br>
+        <button type="button" class="btn btn-ghost" style="margin-top:12px" onclick="doLogout()">تسجيل خروج من المتصفح</button>
+        <div class="status-line">تسجيل الخروج بيلغي التوكن وبيمسح دخولك من الجهاز ده — حسابك بيفضل موجود وتقدر تدخل بيه تاني.</div>
+      </div>
+
+      <!-- session-mode done -->
+      <div id="doneSessionBox" class="hidden" style="text-align:center">
+        <div class="msg ok show" id="doneSessionMsg"></div>
+        <p style="line-height:2;color:#cfe0ee">التوكن اتبعت لجلسة اللعبة — ارجع للعبة وهتلاقي حسابك دخل لوحده خلال ثواني. لو اللعبة كانت مقفولة، افتحها كضيف وادخل بحسابك من جديد.</p>
+        <a class="btn btn-blue" id="openPlayBtn" href="/play/">فتح صفحة اللعب</a>
+        <br>
+        <button type="button" class="btn btn-ghost" style="margin-top:12px" onclick="doLogout()">تسجيل خروج من الجهاز ده</button>
+      </div>
+    </div>
+    <p class="login-tag">لسه معندكش حساب؟ دوس «تسجيل جديد» فوق — أو <a href="/">ارجع للرئيسية</a> وادخل كزائر.</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="foot-brand"><img src="/marhab-home/img/logo.png" alt="" width="34" height="34"> عالمي — عالم افتراضي مصري</div>
+  <ul class="foot-links"><li><a href="/play/">العب من المتصفح</a></li><li><a href="/#download">تحميل التطبيق</a></li><li><a href="https://newalamy.com/discord" target="_blank" rel="noopener">ديسكورد</a></li><li><a href="/shop">المتجر</a></li><li><a href="/login/">صفحة الدخول</a></li><li><a href="/">الرئيسية</a></li></ul>
+  <div>© 2026 3almy — جميع الحقوق محفوظة.</div>
+</footer>
+
+<script>
+
+(function () {
+  'use strict';
+
+  /* ================= config ================= */
+  var params = new URLSearchParams(location.search);
+  var API_BASE = params.get('api_base') || '';
+  var SFS_HOST = params.get('sfs_host') || 'newalamy.com';
+  var SFS_PORT = parseInt(params.get('sfs_port') || '443', 10);
+  var SFS_SSL = true;
+  if (params.get('sfs_ssl') === '0' || params.get('sfs_ssl') === 'false') SFS_SSL = false;
+  var SESSION_CODE = params.get('session') || params.get('code') || '';
+  /* NEXT (HTML5 play gate): ?next=/play-html5/ — allowlisted, defaults to /play/ */
+  var NEXT_RAW = params.get('next') || '';
+  var NEXT = (NEXT_RAW === '/play-html5/' || NEXT_RAW === '/play-html5-test/' || NEXT_RAW === '/play-html5-var-trig48/' || NEXT_RAW === '/play-redesign/' || NEXT_RAW === '/play-diag/' || NEXT_RAW === '/play-new/' || NEXT_RAW === '/play/' || NEXT_RAW === '/2008/') ? NEXT_RAW : '/play/';
+  var NEXT_GIVEN = !!NEXT_RAW;
+  (function () {
+    var pnb = document.getElementById('playNowBtn'); if (pnb) pnb.href = NEXT;
+    var opb = document.getElementById('openPlayBtn'); if (opb) opb.href = NEXT;
+  })();
+  var MODE = SESSION_CODE ? 'session' : 'standalone';
+  var TOKEN_KEY = 'marhab_login_token';
+  var USER_KEY = 'marhab_login_user';
+  var GENDER_KEY = 'marhab_gender';
+
+  /* PLAY GATE (staging): mirror the login token into a cookie so nginx can
+     enforce the gate server-side (localStorage is invisible to nginx). The
+     cookie carries the same token the game already uses; the server
+     re-validates it on every /play/ request, so a forged cookie cannot log
+     anyone in as someone else — the game still checks the token at login. */
+  function setTokenCookie(token) {
+    try {
+      if (token && /^[0-9a-f]{64}$/.test(token)) {
+        document.cookie = TOKEN_KEY + '=' + token + '; Path=/; Max-Age=2592000; Secure; SameSite=Lax';
+      }
+    } catch (e) {}
+  }
+  function clearTokenCookie() {
+    try { document.cookie = TOKEN_KEY + '=; Path=/; Max-Age=0; Secure; SameSite=Lax'; } catch (e) {}
+  }
+
+  /* ================= language (Arabic / Turkish) ================= */
+  // Per-player preference, stored server-side via /app/api/set-language and
+  // in localStorage so it is re-applied on every fresh login. The game client
+  // loads its locale once at startup, so a switch takes effect on next entry.
+  var LANG_KEY = 'marhab_language';
+  function langChoice() {
+    try { var v = localStorage.getItem(LANG_KEY); if (v === 'tr' || v === 'ar') return v; } catch (e) {}
+    return 'ar';
+  }
+  function paintLang() {
+    var l = langChoice();
+    var a = $('langArBtn'), t = $('langTrBtn');
+    if (a) a.classList.toggle('active', l === 'ar');
+    if (t) t.classList.toggle('active', l === 'tr');
+  }
+  function apiSetLanguage(token, lang) {
+    // No CSRF: the token itself is the credential (same as logout).
+    return fetch(API_BASE + '/app/api/set-language', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: token, language: lang })
+    }).then(function (r) { return r.json(); }).catch(function () { return null; });
+  }
+  function applyLangToServer() {
+    var tok = state.token;
+    if (!tok || !/^[0-9a-f]{64}$/.test(tok)) return;
+    var want = langChoice();
+    var tries = 0;
+    (function attempt() {
+      apiSetLanguage(tok, want).then(function (j) {
+        if (j && j.ok && (j.language === 'ar' || j.language === 'tr')) {
+          try { localStorage.setItem(LANG_KEY, j.language); } catch (e) {}
+          paintLang();
+        } else if ((!j || (j && j.error === 'rate')) && tries < 2) {
+          tries++;
+          setTimeout(attempt, 2500);
+        }
+        // 'invalid' (stale token): no retry — the next fresh login re-applies.
+      });
+    })();
+  }
+  window.setLanguageChoice = function (lang) {
+    if (lang !== 'ar' && lang !== 'tr') return;
+    try { localStorage.setItem(LANG_KEY, lang); } catch (e) {}
+    paintLang();
+    applyLangToServer();
+  };
+
+  var state = {
+    mode: MODE, status: 'init', transport: null,
+    code: SESSION_CODE || null, csrf: null,
+    token: null, username: null, deviceId: null,
+    busy: false, isRegister: false, sfs: null
+  };
+  window.__marhabLogin = state;
+
+  /* ================= dom helpers ================= */
+  function $(id) { return document.getElementById(id); }
+  function showMsg(text, kind) {
+    var m = $('msg');
+    m.textContent = text;
+    m.className = 'msg show ' + (kind || 'info');
+  }
+  function hideMsg() { var m = $('msg'); m.className = 'msg'; m.textContent = ''; }
+  function setStatus(text) { $('statusLine').textContent = text; }
+  function enableForms() {
+    ['username', 'password', 'password2', 'email', 'displayName', 'dobDay', 'dobMonth', 'dobYear'].forEach(function (id) { $(id).disabled = false; });
+    var b = $('submitBtn');
+    b.disabled = false;
+    b.textContent = state.isRegister ? 'إنشاء الحساب' : 'دخول';
+    $('submitBtn').textContent = state.isRegister ? 'إنشاء الحساب' : 'دخول';
+  }
+  function disableForms(dis) {
+    ['username', 'password', 'password2', 'email', 'displayName', 'dobDay', 'dobMonth', 'dobYear'].forEach(function (id) { $(id).disabled = dis; });
+    $('submitBtn').disabled = dis;
+  }
+
+  window.switchTab = function (isRegister) {
+    state.isRegister = isRegister;
+    $('tabRegister').classList.toggle('active', isRegister);
+    $('tabLogin').classList.toggle('active', !isRegister);
+    $('emailField').classList.toggle('hidden', !isRegister);
+    $('displayNameField').classList.toggle('hidden', !isRegister);
+    $('dobField').classList.toggle('hidden', !isRegister);
+    $('pw2Field').classList.toggle('hidden', !isRegister);
+    $('genderField').classList.toggle('hidden', !isRegister);
+    $('termsField').classList.toggle('hidden', !isRegister);
+    $('turnstileField').classList.toggle('hidden', !isRegister);
+    $('userField').classList.toggle('hidden', isRegister);
+    $('authTitle').textContent = isRegister ? 'سجّل حساب جديد' : 'ادخل بحسابك';
+    if (state.status === 'ready') {
+      $('submitBtn').textContent = isRegister ? 'إنشاء الحساب' : 'دخول';
+    }
+    hideMsg();
+  };
+
+  /* ================= crypto ================= */
+  function sha256hex(str) {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+        return ('0' + b.toString(16)).slice(-2);
+      }).join('');
+    });
+  }
+
+  /* ================= api ================= */
+  function apiHandshake(code) {
+    return fetch(API_BASE + '/app/api/handshake?code=' + encodeURIComponent(code)).then(function (r) { return r.json(); });
+  }
+  function apiSubmit(path, csrf, body) {
+    return fetch(API_BASE + '/app/api/' + path, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF': csrf },
+      body: JSON.stringify(body)
+    }).then(function (r) {
+      return r.json().then(function (j) { return { http: r.status, json: j }; });
+    });
+  }
+  function apiTokenLogin(csrf, token) {
+    return fetch(API_BASE + '/app/api/token-login', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'X-CSRF': csrf },
+      body: JSON.stringify({ token: token })
+    }).then(function (r) { return r.json(); });
+  }
+  function apiLogout(token) {
+    // No CSRF: the token itself is the credential. Best-effort, never blocks logout.
+    return fetch(API_BASE + '/app/api/logout', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ token: token })
+    }).then(function (r) { return r.json(); }).catch(function () { return null; });
+  }
+  function friendlyError(j) {
+    if (j && j.msg) return j.msg;
+    if (!j) return 'حصلت مشكلة، جرّب تاني.';
+    switch (j.error) {
+      case 'username_taken': return 'الاسم ده متاخد — جرّب اسم تاني.';
+      case 'email_taken': return 'البريد ده مسجّل بالفعل — جرّب تسجيل الدخول.';
+      case 'email': return 'البريد الإلكتروني مش صحيح.';
+      case 'dob': return 'تاريخ الميلاد مش صحيح.';
+      case 'gender': return 'اختار ولد أو بنت.';
+      case 'name': return 'اكتب الاسم اللي هيظهر في اللعبة (من حرفين لـ 30 حرف).';
+      case 'name_taken': return 'الاسم ده محجوز — جرّب اسم تاني.';
+      case 'captcha': return 'تأكد إنك مش روبوت وحاول تاني.';
+      case 'email_domain': return 'الدومين ده مش معروف — سجّل ببريد حقيقي زي Gmail أو Yahoo أو Outlook.';
+      case 'rate': return 'محاولات كتير — استنى دقيقة وحاول تاني.';
+      case 'session': return 'الجلسة خلصت — ارجع للعبة واضغط الزرار تاني (أو حدّث الصفحة).';
+      case 'invalid': return 'بيانات الدخول غير صحيحة.';
+      case 'badrequest': return 'حصلت مشكلة، جرّب تاني.';
+      default: return 'حصلت مشكلة، جرّب تاني.';
+    }
+  }
+
+  /* ================= SFS (standalone mode) ================= */
+  function loadSfsApi() {
+    return new Promise(function (resolve, reject) {
+      if (window.SFS2X) return resolve();
+      var s = document.createElement('script');
+      s.src = 'sfs2x-api.js';
+      s.onload = function () { resolve(); };
+      s.onerror = function () { reject(new Error('تعذّر تحميل مكتبة الاتصال (sfs2x-api.js)')); };
+      document.head.appendChild(s);
+    });
+  }
+  function connectGuest(deviceId) {
+    return new Promise(function (resolve, reject) {
+      var sfs = new SFS2X.SmartFox();
+      var done = false;
+      var to = setTimeout(function () {
+        if (done) return; done = true;
+        try { sfs.disconnect(); } catch (e) {}
+        reject(new Error('انتهت المهلة — السيرفر مردّش'));
+      }, 15000);
+      sfs.addEventListener(SFS2X.SFSEvent.CONNECTION, function (e) {
+        if (!e.success) {
+          if (done) return; done = true; clearTimeout(to);
+          reject(new Error('تعذّر الاتصال بسيرفر اللعبة'));
+          return;
+        }
+        var p = new SFS2X.SFSObject();
+        p.putUtfString('token', '');
+        p.putUtfString('deviceId', deviceId);
+        p.putUtfString('clientKey', 'MARHAB_V2_SSAAASCVVVAAA');
+        p.putUtfString('platform', 'web');
+        p.putUtfString('agent', (navigator.userAgent || '').slice(0, 120));
+        p.putUtfString('client', 'js');
+        p.putUtfString('location', 'web');
+        sfs.send(new SFS2X.LoginRequest('', '', p, 'local'));
+      });
+      sfs.addEventListener(SFS2X.SFSEvent.LOGIN, function (e) {
+        if (done) return; done = true; clearTimeout(to);
+        resolve({ sfs: sfs, user: e.user });
+      });
+      sfs.addEventListener(SFS2X.SFSEvent.LOGIN_ERROR, function (e) {
+        if (done) return; done = true; clearTimeout(to);
+        reject(new Error('الدخول كضيف فشل: ' + (e.errorMessage || '')));
+      });
+      sfs.addEventListener(SFS2X.SFSEvent.CONNECTION_LOST, function () {
+        if (done) return; done = true; clearTimeout(to);
+        reject(new Error('الاتصال انقطع'));
+      });
+      sfs.connect(SFS_HOST, SFS_PORT, SFS_SSL);
+    });
+  }
+  function waitForToken(sfs, ms) {
+    return new Promise(function (resolve) {
+      var done = false;
+      var to = setTimeout(function () { if (!done) { done = true; resolve(null); } }, ms);
+      var h = function (e) {
+        if (e.cmd === 'externalTokenComplete') {
+          if (done) return; done = true; clearTimeout(to);
+          try { sfs.removeEventListener(SFS2X.SFSEvent.EXTENSION_RESPONSE, h); } catch (err) {}
+          var t = null;
+          try { t = e.params.getUtfString('token'); } catch (err) {}
+          resolve(t);
+        }
+      };
+      sfs.addEventListener(SFS2X.SFSEvent.EXTENSION_RESPONSE, h);
+    });
+  }
+
+  /* ================= flows ================= */
+  function initSessionMode() {
+    setStatus('بنتأكد من جلسة اللعبة…');
+    apiHandshake(SESSION_CODE).then(function (j) {
+      if (j.ok && j.csrf) {
+        state.csrf = j.csrf; state.status = 'ready';
+        enableForms();
+        setStatus('متصل بجلسة اللعبة — سجّل أو ادخل، والتوكن هيوصل للعبة لوحدها.');
+      } else {
+        state.status = 'session-error';
+        showMsg('الجلسة دي مش شغالة: ' + (j.msg || 'ارجع للعبة واضغط الزرار تاني'), 'err');
+        setStatus('افتح الصفحة دي من جوّه اللعبة بزرار الدخول.');
+      }
+    }).catch(function (e) {
+      state.status = 'error';
+      showMsg('تعذّر الوصول للسيرفر: ' + e.message, 'err');
+      setStatus('اتأكد من النت وحدّث الصفحة.');
+    });
+  }
+
+  function initStandaloneMode() {
+    setStatus('بنتواصل مع سيرفر اللعبة…');
+    loadSfsApi().then(function () {
+      var deviceId = 'web-' + (crypto.randomUUID ? crypto.randomUUID() : ('' + Date.now() + Math.floor(Math.random() * 1e9)));
+      state.deviceId = deviceId;
+      return connectGuest(deviceId).then(function (r) {
+        state.sfs = r.sfs; state.transport = 'websocket';
+        return sha256hex('marhab:' + deviceId).then(function (h) {
+          var code = 'dev:' + h.slice(0, 40);
+          state.code = code;
+          return apiHandshake(code);
+        }).then(function (j) {
+          if (j.ok && j.csrf) {
+            state.csrf = j.csrf; state.status = 'ready';
+            enableForms();
+            setStatus('متصل — سجّل حساب جديد أو ادخل بحسابك.');
+          } else {
+            state.status = 'session-error';
+            showMsg('الجلسة اترفضت: ' + (j.msg || 'ارجع للعبة واضغط الزرار تاني'), 'err');
+            setStatus('حدّث الصفحة وحاول تاني.');
+          }
+        });
+      });
+    }).catch(function (e) {
+      state.status = 'error';
+      showMsg('تعذّر الاتصال بسيرفر اللعبة: ' + e.message, 'err');
+      setStatus('جرّب تحديث الصفحة. لو المشكلة مستمرة، افتح صفحة اللعب والعب كضيف.');
+    });
+  }
+
+  window.doSubmit = function () {
+    if (state.status !== 'ready' || state.busy) return;
+    var password = $('password').value;
+    var body = null;
+    var displayName = null;
+    if (state.isRegister) {
+      // EMAIL REG 2026-11-09: registration is by email now; the server
+      // derives a Latin username from the local part and returns it.
+      var email = $('email').value.trim().toLowerCase();
+      if (!/^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$/.test(email)) {
+        showMsg('اكتب بريد إلكتروني صحيح — مثال: name@mail.com.', 'err');
+        return;
+      }
+      var regName = $('displayName').value.trim();
+      if (regName.length < 2 || regName.length > 30 || !/[A-Za-z\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF]/.test(regName)) {
+        showMsg('اكتب الاسم اللي هيظهر في اللعبة (من حرفين لـ 30 حرف).', 'err');
+        return;
+      }
+      displayName = regName;
+      if (password.length < 8 || password.length > 128) {
+        showMsg('الباسورد لازم 8 حروف على الأقل.', 'err');
+        return;
+      }
+      if (password !== $('password2').value) { showMsg('الباسورد مش متطابقة.', 'err'); return; }
+      body = { email: email, password: password, displayName: regName };
+      var d = $('dobDay').value, m = $('dobMonth').value, y = $('dobYear').value;
+      if (d || m || y) {
+        if (!d || !m || !y) { showMsg('كمّل تاريخ الميلاد (اليوم والشهر والسنة) أو سيبه فاضي.', 'err'); return; }
+        var dobStr = y + '-' + ('0' + m).slice(-2) + '-' + ('0' + d).slice(-2);
+        var dt = new Date(+y, +m - 1, +d);
+        if (dt.getFullYear() !== +y || dt.getMonth() !== (+m - 1) || dt.getDate() !== +d || dt.getTime() >= Date.now()) {
+          showMsg('تاريخ الميلاد مش صحيح — لازم يكون تاريخ فات.', 'err');
+          return;
+        }
+        body.dob = dobStr;
+      }
+      var g = (document.querySelector('input[name="gender"]:checked') || {}).value;
+      if (g === 'boy') body.gender = 'm';
+      else if (g === 'girl') body.gender = 'f';
+      if (!$('terms') || !$('terms').checked) { showMsg('وافق على شروط الاستخدام وسياسة الخصوصية عشان تكمل التسجيل.', 'err'); return; }
+      var tsResp = (document.querySelector('input[name="cf-turnstile-response"]') || {}).value;
+      if (!tsResp) { showMsg('عدّي تحقق «أنا مش روبوت» الأول.', 'err'); return; }
+      body['cf-turnstile-response'] = tsResp;
+    } else {
+      var ident = $('username').value.trim().toLowerCase();
+      if (!ident) { showMsg('اكتب البريد الإلكتروني أو اسم المستخدم.', 'err'); return; }
+      if (password.length < 8 || password.length > 128) {
+        showMsg('الباسورد لازم 8 حروف على الأقل.', 'err');
+        return;
+      }
+      displayName = ident;
+      body = ident.indexOf('@') >= 0 ? { email: ident, password: password } : { username: ident, password: password };
+    }
+    state.busy = true;
+    disableForms(true);
+    $('submitBtn').textContent = 'بيبعت…';
+    hideMsg();
+    setStatus('بيبعت…');
+    var path = state.isRegister ? 'register' : 'login';
+    var tokenPromise = null;
+    if (MODE === 'standalone' && state.sfs) tokenPromise = waitForToken(state.sfs, 15000);
+    apiSubmit(path, state.csrf, body).then(function (res) {
+      var j = res.json;
+      if (j.ok) {
+        // The server returns the (possibly derived) Latin username.
+        var displayUser = j.username || displayName || '';
+        state.username = displayUser;
+        if (MODE === 'session') {
+          // Remember-me: the server returns the login token in the response —
+          // store it so the next launch logs in without typing the password.
+          if (j.token && /^[0-9a-f]{64}$/.test(j.token)) {
+            try {
+              localStorage.setItem(TOKEN_KEY, j.token);
+              localStorage.setItem(USER_KEY, j.username || displayUser);
+              setTokenCookie(j.token);
+              if (state.isRegister) {
+                var g0 = (document.querySelector('input[name="gender"]:checked') || {}).value;
+                if (g0) localStorage.setItem(GENDER_KEY, g0);
+              }
+            } catch (e) {}
+            state.token = j.token;
+            applyLangToServer();
+          }
+          state.busy = false; state.status = 'done-session';
+          $('authBox').classList.add('hidden');
+          $('doneSessionBox').classList.remove('hidden');
+          $('doneSessionMsg').textContent = state.isRegister
+            ? 'تم إنشاء حساب «' + displayUser + '» — اسمك في اللعبة «' + (displayName || displayUser) + '» — ارجع للعبة وهتدخل بيه لوحدها.'
+            : 'تم الدخول بحساب «' + displayUser + '» — ارجع للعبة وهتدخل بيه لوحدها.';
+          try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+        } else {
+          (tokenPromise || Promise.resolve(null)).then(function (token) {
+            state.busy = false;
+            try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+            if (j.token && /^[0-9a-f]{64}$/.test(j.token)) token = j.token; // website token first: the SFS externalToken is not accepted by the website gates (validator / token-login)
+            if (token && /^[0-9a-f]{64}$/.test(token)) {
+              state.token = token;
+              applyLangToServer();
+              try {
+                localStorage.setItem(TOKEN_KEY, token);
+                localStorage.setItem(USER_KEY, displayUser);
+                setTokenCookie(token);
+                if (state.isRegister) {
+                  var g = (document.querySelector('input[name="gender"]:checked') || {}).value;
+                  if (g) localStorage.setItem(GENDER_KEY, g);
+                }
+              } catch (e) {}
+              state.status = 'done';
+              showLoggedIn(displayUser);
+            } else {
+              state.status = 'token-missing';
+              showMsg('الحساب اتعمل بس التوكن موصلش للصفحة في الوقت المناسب. حدّث الصفحة ودوس «دخول» بنفس بياناتك — هيجيلك توكن جديد.', 'warn');
+              setStatus('الحساب موجود — سجّل دخول بيه من جلسة جديدة.');
+              $('submitBtn').textContent = 'حدّث الصفحة وحاول تاني';
+              $('submitBtn').disabled = false;
+              $('submitBtn').onclick = function () { location.reload(); };
+            }
+          });
+        }
+      } else {
+        state.busy = false;
+        showMsg(friendlyError(j), 'err');
+        try { if (window.turnstile) turnstile.reset(); } catch (e) {}
+        if (j.error === 'session') {
+          state.status = 'session-error';
+          setStatus('الجلسة دي خلصت — حدّث الصفحة لجلسة جديدة.');
+          $('submitBtn').textContent = 'حدّث الصفحة';
+          $('submitBtn').disabled = false;
+          $('submitBtn').onclick = function () { location.reload(); };
+        } else {
+          disableForms(false);
+          $('submitBtn').textContent = state.isRegister ? 'إنشاء الحساب' : 'دخول';
+          setStatus('جرّب تاني — الكود لسه شغال (الفشل مش بيحرق الجلسة).');
+        }
+      }
+    }).catch(function (e) {
+      state.busy = false;
+      disableForms(false);
+      $('submitBtn').textContent = state.isRegister ? 'إنشاء الحساب' : 'دخول';
+      showMsg('تعذّر الوصول للسيرفر: ' + e.message, 'err');
+      setStatus('اتأكد من النت وحاول تاني.');
+    });
+  };
+
+  function showLoggedIn(username) {
+    $('authBox').classList.add('hidden');
+    $('doneSessionBox').classList.add('hidden');
+    $('loggedInBox').classList.remove('hidden');
+    $('loggedInMsg').textContent = 'أهلًا بيك يا «' + username + '» — أنت مسجّل دخول دلوقتي.';
+    /* PLAY GATE: came here from a gated page (?next=) — open it now instead
+       of waiting for the button. Direct visits (no ?next=) stay put. */
+    if (NEXT_GIVEN) setTimeout(function () { location.href = NEXT; }, 1200);
+  }
+  window.doLogout = function () {
+    var tok = null;
+    try { tok = localStorage.getItem(TOKEN_KEY); } catch (e) {}
+    var done = function () {
+      try { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(USER_KEY); } catch (e) {}
+      clearTokenCookie();
+      if (MODE === 'session') showLoggedOut();
+      else location.reload();
+    };
+    if (tok && /^[0-9a-f]{64}$/.test(tok)) {
+      apiLogout(tok).then(done, done);
+      setTimeout(done, 3000); // never hang on the network
+    } else {
+      done();
+    }
+  };
+
+  function showLoggedOut() {
+    $('authBox').classList.add('hidden');
+    $('loggedInBox').classList.add('hidden');
+    $('doneSessionBox').classList.remove('hidden');
+    $('doneSessionMsg').textContent = 'تم تسجيل الخروج من الجهاز ده — ارجع للعبة وسجّل دخول من جديد لو عايز.';
+    state.status = 'logged-out';
+  }
+
+  /* ================= dob selects (email reg) ================= */
+  var MONTHS_AR = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+  function fillDob() {
+    var day = $('dobDay'), mon = $('dobMonth'), yr = $('dobYear');
+    if (!day || day.options.length > 1) return;
+    var i, o;
+    for (i = 1; i <= 31; i++) { o = document.createElement('option'); o.value = i; o.textContent = i; day.appendChild(o); }
+    for (i = 1; i <= 12; i++) { o = document.createElement('option'); o.value = i; o.textContent = MONTHS_AR[i - 1]; mon.appendChild(o); }
+    var nowY = new Date().getFullYear();
+    for (i = nowY; i >= nowY - 100; i--) { o = document.createElement('option'); o.value = i; o.textContent = i; yr.appendChild(o); }
+  }
+
+  /* ================= init ================= */
+  function init() {
+    fillDob();
+    paintLang();
+    var savedToken = null, savedUser = null;
+    try { savedToken = localStorage.getItem(TOKEN_KEY); savedUser = localStorage.getItem(USER_KEY); } catch (e) {}
+    if (savedToken && savedUser && /^[0-9a-f]{64}$/.test(savedToken)) {
+      // Remember-me: verify the stored token with the server (it may have
+      // been revoked by an explicit logout) — never trust it blindly.
+      state.token = savedToken; state.username = savedUser;
+      tryAutoLogin(savedToken, savedUser);
+      return;
+    }
+    if (MODE === 'session') initSessionMode();
+    else initStandaloneMode();
+    // LOGIN is the default tab (fix 2026-11-16: the 2026-11-15 build
+    // defaulted to register with the login form hidden and no working login tab).
+    // switchTab(false) keeps the register-only rows hidden (they start hidden in the HTML).
+    switchTab(state.isRegister);
+  }
+
+  function tryAutoLogin(savedToken, savedUser) {
+    setStatus('بنرجّع تسجيل دخولك…');
+    if (MODE === 'session') {
+      apiHandshake(SESSION_CODE).then(function (j) {
+        if (!(j.ok && j.csrf)) throw new Error(j.msg || 'session');
+        return apiTokenLogin(j.csrf, savedToken);
+      }).then(function (r) {
+        if (r && r.ok && r.token) {
+          try {
+            localStorage.setItem(TOKEN_KEY, r.token);
+            localStorage.setItem(USER_KEY, r.username || savedUser);
+            setTokenCookie(r.token);
+          } catch (e) {}
+          state.token = r.token; state.username = r.username || savedUser; state.status = 'done-session';
+          applyLangToServer();
+          $('authBox').classList.add('hidden');
+          $('doneSessionBox').classList.remove('hidden');
+          $('doneSessionMsg').textContent = 'أهلًا بعودتك يا «' + (r.username || savedUser) + '» — دخلنا بحسابك لوحده، ارجع للعبة وهتلاقيه شغال.';
+        } else {
+          throw new Error('invalid');
+        }
+      }).catch(function () {
+        try { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(USER_KEY); } catch (e) {}
+        clearTokenCookie();
+        state.token = null; state.username = null;
+        initSessionMode();
+        switchTab(state.isRegister);
+      });
+    } else {
+      loadSfsApi().then(function () {
+        var deviceId = 'web-' + (crypto.randomUUID ? crypto.randomUUID() : ('' + Date.now() + Math.floor(Math.random() * 1e9)));
+        state.deviceId = deviceId;
+        return connectGuest(deviceId).then(function (r) {
+          state.sfs = r.sfs; state.transport = 'websocket';
+          return sha256hex('marhab:' + deviceId).then(function (h) {
+            return apiHandshake('dev:' + h.slice(0, 40));
+          });
+        }).then(function (j) {
+          if (!(j.ok && j.csrf)) throw new Error('session');
+          state.csrf = j.csrf;
+          return apiTokenLogin(j.csrf, savedToken);
+        }).then(function (r) {
+          if (r && r.ok && r.token) {
+            try {
+              localStorage.setItem(TOKEN_KEY, r.token);
+              localStorage.setItem(USER_KEY, r.username || savedUser);
+              setTokenCookie(r.token);
+            } catch (e) {}
+            state.token = r.token; state.username = r.username || savedUser; state.status = 'done';
+            applyLangToServer();
+            try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+            showLoggedIn(state.username);
+          } else {
+            throw new Error('invalid');
+          }
+        });
+      }).catch(function () {
+        try { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(USER_KEY); } catch (e) {}
+        clearTokenCookie();
+        state.token = null; state.username = null;
+        if (state.sfs && state.csrf) {
+          state.status = 'ready';
+          enableForms();
+          setStatus('متصل — سجّل حساب جديد أو ادخل بحسابك.');
+          switchTab(state.isRegister);
+        } else {
+          try { if (state.sfs) state.sfs.disconnect(); } catch (e) {}
+          state.sfs = null; state.csrf = null;
+          initStandaloneMode();
+          switchTab(state.isRegister);
+        }
+      });
+    }
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+
+</script>
+</body>
+</html>
